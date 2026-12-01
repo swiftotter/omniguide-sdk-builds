@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.14.1 */
+/*! @swiftotter/omniguide-styles v0.15.0 */
 :root {
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
@@ -99,6 +99,8 @@
   --omniguide-disabled-surface: var(--omniguide-grey-light);
   --omniguide-ring-accent: rgba(255, 150, 90, 0.22);
   --omniguide-shadow-accent: rgba(0, 0, 0, 0.18);
+  --omniguide-price-pending-shadow: rgba(0, 0, 0, 0.3);
+  --omniguide-price-pending-blur: 6px;
   --omniguide-glow-primary: rgba(40, 71, 52, 0.28);
   --omniguide-focus-ring-color: rgba(40, 71, 52, 0.4);
   --omniguide-text-muted: rgba(13, 20, 38, 0.6);

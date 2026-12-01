@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.14.1 */
+/*! @swiftotter/omniguide-styles v0.15.0 */
 :root {
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
@@ -99,6 +99,8 @@
   --omniguide-disabled-surface: var(--omniguide-grey-light);
   --omniguide-ring-accent: rgba(255, 150, 90, 0.22);
   --omniguide-shadow-accent: rgba(0, 0, 0, 0.18);
+  --omniguide-price-pending-shadow: rgba(0, 0, 0, 0.3);
+  --omniguide-price-pending-blur: 6px;
   --omniguide-glow-primary: rgba(40, 71, 52, 0.28);
   --omniguide-focus-ring-color: rgba(40, 71, 52, 0.4);
   --omniguide-text-muted: rgba(13, 20, 38, 0.6);
@@ -147,6 +149,7 @@
 .omniguide :where(button) {
   cursor: pointer;
   text-transform: none;
+  font-family: inherit;
   border: none;
   background: none;
   padding: 0;
@@ -186,6 +189,11 @@
 .omniguide-modal__overlay :where(h1, h2, h3, h4, h5, h6),
 .omniguide-search-inline :where(h1, h2, h3, h4, h5, h6) {
   font-family: var(--omniguide-font-heading);
+}
+
+.omniguide-modal__overlay :where(button),
+.omniguide-search-inline :where(button) {
+  font-family: inherit;
 }
 
 .omniguide-pr-star-rating {
@@ -290,12 +298,12 @@
   box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--omniguide-sheet-ink) 30%, transparent);
 }
 
-.omniguide .omniguide-srp .omniguide-srp__input:focus-visible {
+.omniguide :is(.omniguide-srp, .omniguide-srp-page) .omniguide-srp__input:focus-visible {
   outline: none !important;
 }
 
-.omniguide .omniguide-srp .omniguide-srp__input,
-.omniguide .omniguide-srp .omniguide-srp__input:focus {
+.omniguide :is(.omniguide-srp, .omniguide-srp-page) .omniguide-srp__input,
+.omniguide :is(.omniguide-srp, .omniguide-srp-page) .omniguide-srp__input:focus {
   flex: 1;
   min-width: 0;
   height: 100%;
@@ -310,9 +318,21 @@
   box-shadow: none;
   appearance: none;
 }
-.omniguide .omniguide-srp .omniguide-srp__input::-webkit-search-cancel-button,
-.omniguide .omniguide-srp .omniguide-srp__input:focus::-webkit-search-cancel-button {
+.omniguide :is(.omniguide-srp, .omniguide-srp-page) .omniguide-srp__input::-webkit-search-cancel-button,
+.omniguide :is(.omniguide-srp, .omniguide-srp-page) .omniguide-srp__input:focus::-webkit-search-cancel-button {
   display: none;
+}
+
+.omniguide .omniguide-srp-page__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 24px;
+  color: var(--omniguide-sheet-ink);
+}
+.omniguide .omniguide-srp-page__bar .omniguide-srp__form {
+  flex: 0 1 640px;
 }
 
 .omniguide .omniguide-srp .omniguide-sheet__close {
@@ -621,6 +641,30 @@
   padding-bottom: 40px;
   background: var(--omniguide-color-white, #fff);
   box-shadow: 0 -1px 0 color-mix(in srgb, var(--omniguide-color-text-heading, #0d1426) 10%, transparent);
+}
+
+.omniguide-price--pending,
+.omniguide-price--pending * {
+  color: transparent !important;
+  text-shadow: 0 0 var(--omniguide-price-pending-blur) var(--omniguide-price-pending-shadow) !important;
+  text-decoration-color: transparent;
+  user-select: none;
+}
+
+.omniguide-price-struck--pending {
+  text-decoration-color: transparent !important;
+}
+
+.omniguide-price__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .omniguide .omniguide-product-tile {
