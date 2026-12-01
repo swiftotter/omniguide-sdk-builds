@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.14.1 */
+/*! @swiftotter/omniguide-styles v0.15.0 */
 :root,
 .omniguide {
   --omniguide-color-primary: #191919;
@@ -764,6 +764,12 @@
 .omniguide-ta-bar__ask:hover,
 .omniguide-ta-bar__ask:focus,
 .omniguide-ta-bar__ask:active,
+.omniguide-quick-filters__pill:hover,
+.omniguide-quick-filters__pill:focus,
+.omniguide-quick-filters__pill:active,
+.omniguide-chat__chip-remove:hover,
+.omniguide-chat__chip-remove:focus,
+.omniguide-chat__chip-remove:active,
 .omniguide-chat__nav-btn:hover,
 .omniguide-chat__nav-btn:focus,
 .omniguide-chat__nav-btn:active,
