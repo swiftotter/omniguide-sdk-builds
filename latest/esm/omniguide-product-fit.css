@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.14.1 */
+/*! @swiftotter/omniguide-styles v0.15.0 */
 :root {
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
@@ -99,6 +99,8 @@
   --omniguide-disabled-surface: var(--omniguide-grey-light);
   --omniguide-ring-accent: rgba(255, 150, 90, 0.22);
   --omniguide-shadow-accent: rgba(0, 0, 0, 0.18);
+  --omniguide-price-pending-shadow: rgba(0, 0, 0, 0.3);
+  --omniguide-price-pending-blur: 6px;
   --omniguide-glow-primary: rgba(40, 71, 52, 0.28);
   --omniguide-focus-ring-color: rgba(40, 71, 52, 0.4);
   --omniguide-text-muted: rgba(13, 20, 38, 0.6);
@@ -147,6 +149,7 @@
 .omniguide :where(button) {
   cursor: pointer;
   text-transform: none;
+  font-family: inherit;
   border: none;
   background: none;
   padding: 0;
@@ -186,6 +189,11 @@
 .omniguide-modal__overlay :where(h1, h2, h3, h4, h5, h6),
 .omniguide-search-inline :where(h1, h2, h3, h4, h5, h6) {
   font-family: var(--omniguide-font-heading);
+}
+
+.omniguide-modal__overlay :where(button),
+.omniguide-search-inline :where(button) {
+  font-family: inherit;
 }
 
 .omniguide-text--h1 {
@@ -3249,8 +3257,6 @@
 
 .omniguide-cq {
   margin: 18px 0 22px;
-  padding-top: 18px;
-  border-top: 1px solid var(--omniguide-border-light);
   color: var(--omniguide-text-heading);
 }
 
@@ -3393,23 +3399,27 @@
 .omniguide-cq__custom {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-top: 12px;
+  gap: 8px;
   padding: 4px 4px 4px 20px;
   border-radius: var(--omniguide-radius-full);
   background: var(--omniguide-grey-lightest);
 }
 
-.omniguide-cq__custom--rows {
-  display: grid;
-  grid-template-columns: 18px 1fr auto;
-  margin-top: 0;
-  padding: 8px 4px;
-  border-radius: 0;
+.omniguide-cq__custom-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
   background: none;
+  color: var(--omniguide-text-heading);
+  cursor: pointer;
 }
-.omniguide-cq__custom--rows .omniguide-cq__radio {
-  margin-top: 0;
+.omniguide-cq__custom-close:hover {
+  background: var(--omniguide-border-control);
 }
 
 .omniguide-cq__custom-input {
@@ -3430,10 +3440,15 @@
 .omniguide-cq__option:focus-visible,
 .omniguide-cq__group-head:focus-visible,
 .omniguide-cq__custom-send:focus-visible,
+.omniguide-cq__custom-close:focus-visible,
 .omniguide-cq__continue:focus-visible,
 .omniguide-cq__search:focus-visible {
   outline: 2px solid var(--omniguide-color-primary);
   outline-offset: 2px;
+}
+
+.omniguide-cq__custom-input:focus-visible {
+  outline: none !important;
 }
 
 .omniguide-cq__custom:focus-within {
@@ -3651,6 +3666,203 @@
     transform: rotate(360deg);
   }
 }
+.omniguide-offered {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.omniguide-form__option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border: 1.2px solid var(--omniguide-border-control);
+  border-radius: var(--omniguide-radius-full);
+  background-color: var(--omniguide-color-white);
+  color: var(--omniguide-text-heading);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.omniguide-form__option:hover {
+  border-color: var(--omniguide-text-heading);
+}
+
+.omniguide-form__option {
+  position: relative;
+}
+
+.omniguide-form__option--on {
+  border-color: var(--omniguide-color-primary);
+  background-color: var(--omniguide-color-primary);
+  color: var(--omniguide-color-white);
+}
+
+.omniguide-form__option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.omniguide-form__option:focus-within {
+  outline: 2px solid var(--omniguide-color-primary);
+  outline-offset: 2px;
+}
+
+.omniguide-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.omniguide-form__field {
+  margin: 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+
+.omniguide-form__label {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--omniguide-text-base);
+}
+
+.omniguide-form__number {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.omniguide-form__number input {
+  width: 96px;
+  padding: 6px 10px;
+  border: 1px solid var(--omniguide-button-border-color);
+  border-radius: var(--omniguide-radius-sm);
+  font-size: 14px;
+}
+
+.omniguide-form__select {
+  min-width: 160px;
+  max-width: 100%;
+  padding: 9px 15px;
+  border: 1.2px solid var(--omniguide-border-control);
+  border-radius: var(--omniguide-radius-sm);
+  background-color: var(--omniguide-color-white);
+  color: var(--omniguide-text-heading);
+  font-size: 14px;
+}
+.omniguide-form__select:focus-visible {
+  outline: 2px solid var(--omniguide-color-primary);
+  outline-offset: 2px;
+}
+
+.omniguide-form__unit {
+  font-size: 13px;
+  color: var(--omniguide-text-base);
+}
+
+.omniguide-form__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.omniguide-form__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.omniguide-form__save,
+.omniguide-form__cancel {
+  padding: 8px 18px;
+  border-radius: var(--omniguide-radius-full);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.omniguide-form__save {
+  border: none;
+  background-color: var(--omniguide-color-primary);
+  color: var(--omniguide-color-white);
+}
+.omniguide-form__save:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.omniguide-form__cancel {
+  border: 1px solid var(--omniguide-button-border-color);
+  background: none;
+  color: var(--omniguide-text-base);
+}
+
+.omniguide-form__panel {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: var(--omniguide-radius-lg);
+  background-color: var(--omniguide-surface-accent-soft);
+}
+
+.omniguide-form__open {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--omniguide-text-heading);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.omniguide-form__open:hover {
+  background-color: var(--omniguide-surface-accent-soft-hover);
+}
+.omniguide-form__open:focus-visible {
+  outline: 2px solid var(--omniguide-color-primary);
+  outline-offset: 2px;
+}
+
+.omniguide-form__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--omniguide-color-white);
+  color: var(--omniguide-color-accent-contrast);
+}
+
+.omniguide-form__open-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.omniguide-form__open-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.omniguide-form__held {
+  font-size: 14px;
+  color: var(--omniguide-text-base);
+}
+
+.omniguide-form__chevron {
+  display: inline-flex;
+  flex: none;
+  color: var(--omniguide-color-primary);
+}
+
 .omniguide-card-base {
   background-color: var(--omniguide-color-white);
   border: 1px solid rgba(0, 0, 0, 0.1);
@@ -3786,16 +3998,6 @@
 }
 .omniguide-product-card--rail.omniguide-product-card--top-pick .omniguide-product-card__badge::before {
   background: var(--omniguide-color-accent);
-}
-.omniguide-product-card--rail .omniguide-product-card__flags {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 8px;
-}
-.omniguide-product-card--rail .omniguide-product-card__flags .omniguide-product-card__badge {
-  margin-bottom: 0;
 }
 .omniguide-product-card--rail .omniguide-product-card__stock {
   display: inline-flex;
@@ -3981,16 +4183,25 @@
 }
 
 .omniguide-product-card__discount-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
   background-color: var(--omniguide-color-discount);
   color: var(--omniguide-color-white);
   padding: 4px 10px;
-  border-radius: var(--omniguide-radius-sm);
-  font-size: var(--omniguide-text-size-body);
-  font-weight: 400;
-  z-index: 5;
+  border-radius: var(--omniguide-radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.omniguide-product-card__flags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.omniguide-product-card__flags .omniguide-product-card__badge {
+  margin-bottom: 0;
 }
 
 .omniguide-product-card__rating {
@@ -4369,6 +4580,55 @@
   animation: omniguide-skeleton-pulse 1.5s ease-in-out infinite;
 }
 
+.omniguide-fit {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--omniguide-text-heading);
+}
+
+.omniguide-fit__icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--omniguide-color-accent-contrast);
+}
+.omniguide-fit__icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.omniguide-fit--closest {
+  color: var(--omniguide-text-muted);
+}
+
+.omniguide-price--pending,
+.omniguide-price--pending * {
+  color: transparent !important;
+  text-shadow: 0 0 var(--omniguide-price-pending-blur) var(--omniguide-price-pending-shadow) !important;
+  text-decoration-color: transparent;
+  user-select: none;
+}
+
+.omniguide-price-struck--pending {
+  text-decoration-color: transparent !important;
+}
+
+.omniguide-price__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .omniguide-product-tile__flag {
   display: inline-flex;
   align-items: center;
@@ -4446,7 +4706,7 @@
   width: 30px;
   height: 30px;
   padding: 0;
-  border: 1px solid var(--omniguide-grey-lighter);
+  border: 1px solid var(--omniguide-color-border, var(--omniguide-grey-lighter));
   border-radius: var(--omniguide-radius-md, 8px);
   background-color: var(--omniguide-color-white);
   color: var(--omniguide-text-secondary);
@@ -4456,7 +4716,7 @@
 .omniguide-feedback__button:hover {
   border-color: var(--omniguide-color-primary);
   color: var(--omniguide-color-primary);
-  background-color: rgba(27, 123, 95, 0.05);
+  background-color: color-mix(in srgb, var(--omniguide-color-primary) 5%, transparent);
 }
 .omniguide-feedback__button:focus-visible {
   outline: 2px solid var(--omniguide-color-primary);
@@ -4511,7 +4771,7 @@
 .omniguide-feedback__textarea:focus {
   outline: none;
   border-color: var(--omniguide-color-primary);
-  box-shadow: 0 0 0 3px rgba(27, 123, 95, 0.1);
+  box-shadow: 0 0 0 3px var(--omniguide-surface-primary-soft);
 }
 .omniguide-feedback__textarea::placeholder {
   color: var(--omniguide-text-secondary);
@@ -4535,8 +4795,8 @@
   cursor: pointer;
   transition: all 0.2s ease;
 }
-.omniguide-feedback__submit:hover {
-  background-color: #156b53;
+.omniguide-feedback__submit:hover:not(:disabled) {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12));
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 .omniguide-feedback__submit:active {
