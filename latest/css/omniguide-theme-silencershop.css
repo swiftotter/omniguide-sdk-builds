@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.15.0 */
+/*! @swiftotter/omniguide-styles v0.16.0 */
 :root,
 .omniguide {
   --omniguide-color-primary: #191919;
@@ -46,7 +46,7 @@
   box-sizing: inherit;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__mark {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__mark {
   width: 40px;
   height: 40px;
   flex: 0 0 40px;
@@ -59,8 +59,8 @@
   overflow: hidden;
 }
 
-.omniguide .omniguide-cr-ask__mark:has(.omniguide-cr-ask__mark-img),
-.omniguide .omniguide-cr-results__brand-mark:has(.omniguide-cr-results__brand-mark-img) {
+.omniguide.omniguide .omniguide-cr-ask__mark:has(.omniguide-cr-ask__mark-img),
+.omniguide.omniguide .omniguide-cr-results__brand-mark:has(.omniguide-cr-results__brand-mark-img) {
   width: 40px;
   height: 40px;
   flex: 0 0 40px;
@@ -73,17 +73,17 @@
   overflow: hidden;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__mark-img,
-.omniguide .omniguide-cr-ask__mark .omniguide-cr-ask__mark-img,
-.omniguide .omniguide-cr-results__brand-mark .omniguide-cr-results__brand-mark-img {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__mark-img,
+.omniguide.omniguide .omniguide-cr-ask__mark .omniguide-cr-ask__mark-img,
+.omniguide.omniguide .omniguide-cr-results__brand-mark .omniguide-cr-results__brand-mark-img {
   width: 58%;
   height: 58%;
   max-width: none;
   object-fit: contain;
 }
 
-.omniguide .omniguide-cr-questionnaire__logo,
-.omniguide .omniguide-cr-questionnaire--band .omniguide-cr-questionnaire__logo {
+.omniguide.omniguide .omniguide-cr-questionnaire__logo,
+.omniguide.omniguide .omniguide-cr-questionnaire--band .omniguide-cr-questionnaire__logo {
   width: 18px;
   height: 18px;
   max-width: none;
@@ -94,73 +94,73 @@
   object-fit: contain;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser,
-.omniguide .omniguide-cr-skeleton {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser,
+.omniguide.omniguide .omniguide-cr-skeleton {
   border: 1px solid #f0f0f0;
   box-shadow: none;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__eyebrow,
-.omniguide .omniguide-cr-ask .omniguide-cr-ask__eyebrow {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__eyebrow,
+.omniguide.omniguide .omniguide-cr-ask .omniguide-cr-ask__eyebrow {
   display: none;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta:hover {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta:hover {
   background-color: #b0151f;
 }
 
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta,
-.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__ask {
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__cta,
+.omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__ask {
   border-radius: 6px;
 }
 
-.omniguide .omniguide-cr-questionnaire__title {
+.omniguide.omniguide .omniguide-cr-questionnaire__title {
   font-weight: 700;
 }
 
-.omniguide .omniguide-pr-option-pill,
-.omniguide .omniguide-pr-cfq__field {
+.omniguide.omniguide .omniguide-pr-option-pill,
+.omniguide.omniguide .omniguide-pr-cfq__field {
   border-radius: 6px;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chat__messages--category {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chat__messages--category {
   padding-inline: 0;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chat__empty-state-title {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chat__empty-state-title {
   margin-bottom: 12px;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-cr-ask__back {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-cr-ask__back {
   padding-left: 12px;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-cr-ask__close {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-cr-ask__close {
   margin-left: auto;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-privacy__toggle,
-.omniguide .omniguide-cr-ask .omniguide-privacy--expanded .omniguide-privacy__toggle {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-privacy__toggle,
+.omniguide.omniguide .omniguide-cr-ask .omniguide-privacy--expanded .omniguide-privacy__toggle {
   margin: 0;
   padding: 4px 0;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-privacy__content {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-privacy__content {
   padding-inline: 0;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chips {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chips {
   gap: 8px;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chip--category,
-.omniguide .omniguide-intent-answer-btn {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chip--category,
+.omniguide.omniguide .omniguide-intent-answer-btn {
   min-height: 0;
   padding: 8px 14px;
   border: 1px solid #e8e5e2;
@@ -173,45 +173,43 @@
   line-height: 1.3;
   transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
 }
-.omniguide .omniguide-cr-ask .omniguide-chip--category:hover, .omniguide .omniguide-cr-ask .omniguide-chip--category[data-hovered=true],
-.omniguide .omniguide-intent-answer-btn:hover,
-.omniguide .omniguide-intent-answer-btn[data-hovered=true] {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chip--category:hover, .omniguide.omniguide .omniguide-cr-ask .omniguide-chip--category[data-hovered=true], .omniguide.omniguide .omniguide-intent-answer-btn:hover, .omniguide.omniguide .omniguide-intent-answer-btn[data-hovered=true] {
   border-color: #d51c29;
   background: #fff;
   color: #d51c29;
 }
-.omniguide .omniguide-cr-ask .omniguide-chip--category:focus-visible,
-.omniguide .omniguide-intent-answer-btn:focus-visible {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chip--category:focus-visible,
+.omniguide.omniguide .omniguide-intent-answer-btn:focus-visible {
   outline: 2px solid #d51c29;
   outline-offset: 2px;
 }
-.omniguide .omniguide-cr-ask .omniguide-chip--category[data-selected=true],
-.omniguide .omniguide-intent-answer-btn[data-selected=true] {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chip--category[data-selected=true],
+.omniguide.omniguide .omniguide-intent-answer-btn[data-selected=true] {
   border-color: #191919;
   background: #191919;
   color: #fff;
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chat__message-content--category {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chat__message-content--category {
   max-width: 860px;
 }
 
-.omniguide .omniguide-qa__question {
+.omniguide.omniguide .omniguide-qa__question {
   margin-bottom: 12px;
 }
 
-.omniguide .omniguide-feedback__button {
+.omniguide.omniguide .omniguide-feedback__button {
   border-width: 1px;
   border-style: solid;
   background-color: #fff;
 }
 
-.omniguide .omniguide-feedback__button:not(:hover):not(:focus-visible) {
+.omniguide.omniguide .omniguide-feedback__button:not(:hover):not(:focus-visible) {
   border-color: var(--omniguide-grey-lighter);
 }
 
-.omniguide .omniguide-cr-ask .omniguide-chat__input-form--category,
-.omniguide .omniguide-cr-ask .omniguide-chat__submit-btn--category {
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chat__input-form--category,
+.omniguide.omniguide .omniguide-cr-ask .omniguide-chat__submit-btn--category {
   border-radius: 6px;
 }
 
@@ -234,14 +232,14 @@
   object-fit: contain;
 }
 
-.omniguide-sheet__logo {
+.omniguide .omniguide-sheet__logo {
   width: 48px;
   height: 48px;
   max-height: none;
 }
 
-.omniguide-modal__overlay--sheet,
-.omniguide .omniguide-srp {
+.omniguide .omniguide-modal__overlay--sheet,
+.omniguide.omniguide .omniguide-srp {
   --omniguide-sheet-accent: #d51c29;
   --omniguide-sheet-accent-ink: #fff;
 }
@@ -537,7 +535,7 @@
 .omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-tile__price--sale .omniguide-product-tile__price-current {
   color: #d51c29;
 }
-.omniguide .omniguide-product-list.omniguide-product-list .omniguide-pr-star-rating__count {
+.omniguide.omniguide .omniguide-product-list.omniguide-product-list .omniguide-pr-star-rating__count {
   font-size: 13px;
   color: #646464;
 }
@@ -654,7 +652,7 @@
   align-items: normal;
   justify-content: flex-end;
 }
-.omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-tile__flag {
+.omniguide.omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-tile__flag {
   padding: 5px 10px;
   border: 0;
   border-radius: 0;
@@ -666,7 +664,7 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-.omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-tile__flag--top-pick {
+.omniguide.omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-tile__flag--top-pick {
   --omniguide-color-flag-bg: #d51c29;
 }
 @container (max-width: 720px) {
@@ -695,231 +693,121 @@
   font-size: 16px;
 }
 
-.omniguide-chat:not(.omniguide-chat--category):not(.omniguide-chat--mobile):not(.omniguide-chat--compact) .omniguide-chat__input-form.omniguide-chat__input-form,
-.omniguide-chat:not(.omniguide-chat--category):not(.omniguide-chat--mobile):not(.omniguide-chat--compact) .omniguide-chat__submit-btn {
+.omniguide .omniguide-chat:not(.omniguide-chat--category):not(.omniguide-chat--mobile):not(.omniguide-chat--compact) .omniguide-chat__input-form.omniguide-chat__input-form,
+.omniguide .omniguide-chat:not(.omniguide-chat--category):not(.omniguide-chat--mobile):not(.omniguide-chat--compact) .omniguide-chat__submit-btn {
   border-radius: 6px;
 }
 
-.omniguide-cr-questionnaire__close:hover, .omniguide-cr-questionnaire__close:focus, .omniguide-cr-questionnaire__close:active,
-.omniguide-cr-ask__close:hover,
-.omniguide-cr-ask__close:focus,
-.omniguide-cr-ask__close:active,
-.omniguide-chat__ask-btn:hover,
-.omniguide-chat__ask-btn:focus,
-.omniguide-chat__ask-btn:active,
-.omniguide-chat__go-btn:hover,
-.omniguide-chat__go-btn:focus,
-.omniguide-chat__go-btn:active,
-.omniguide-modal__close-btn:hover,
-.omniguide-modal__close-btn:focus,
-.omniguide-modal__close-btn:active,
-.omniguide-query-row:hover,
-.omniguide-query-row:focus,
-.omniguide-query-row:active,
-.omniguide-srp__clear:hover,
-.omniguide-srp__clear:focus,
-.omniguide-srp__clear:active,
-.omniguide-sheet__close:hover,
-.omniguide-sheet__close:focus,
-.omniguide-sheet__close:active,
-.omniguide-sheet__ask-open:hover,
-.omniguide-sheet__ask-open:focus,
-.omniguide-sheet__ask-open:active,
-.omniguide-sheet__chip:hover,
-.omniguide-sheet__chip:focus,
-.omniguide-sheet__chip:active,
-.omniguide-sheet__back:hover,
-.omniguide-sheet__back:focus,
-.omniguide-sheet__back:active,
-.omniguide-sheet__all:hover,
-.omniguide-sheet__all:focus,
-.omniguide-sheet__all:active,
-.omniguide-sheet__link:hover,
-.omniguide-sheet__link:focus,
-.omniguide-sheet__link:active,
-.omniguide-sheet__suggestion:hover,
-.omniguide-sheet__suggestion:focus,
-.omniguide-sheet__suggestion:active,
-.omniguide-sheet__turn:hover,
-.omniguide-sheet__turn:focus,
-.omniguide-sheet__turn:active,
-.omniguide-chat__clear-btn:hover,
-.omniguide-chat__clear-btn:focus,
-.omniguide-chat__clear-btn:active,
-.omniguide-pr-review-insights__chevron-btn:hover,
-.omniguide-pr-review-insights__chevron-btn:focus,
-.omniguide-pr-review-insights__chevron-btn:active,
-.omniguide-privacy__toggle:hover,
-.omniguide-privacy__toggle:focus,
-.omniguide-privacy__toggle:active,
-.omniguide-privacy__link:hover,
-.omniguide-privacy__link:focus,
-.omniguide-privacy__link:active,
-.omniguide-cr-ask__back:hover,
-.omniguide-cr-ask__back:focus,
-.omniguide-cr-ask__back:active,
-.omniguide-ta-bar__all:hover,
-.omniguide-ta-bar__all:focus,
-.omniguide-ta-bar__all:active,
-.omniguide-ta-bar__ask:hover,
-.omniguide-ta-bar__ask:focus,
-.omniguide-ta-bar__ask:active,
-.omniguide-quick-filters__pill:hover,
-.omniguide-quick-filters__pill:focus,
-.omniguide-quick-filters__pill:active,
-.omniguide-chat__chip-remove:hover,
-.omniguide-chat__chip-remove:focus,
-.omniguide-chat__chip-remove:active,
-.omniguide-chat__nav-btn:hover,
-.omniguide-chat__nav-btn:focus,
-.omniguide-chat__nav-btn:active,
-.omniguide-chat__submit-btn:hover,
-.omniguide-chat__submit-btn:focus,
-.omniguide-chat__submit-btn:active,
-.omniguide-feedback__submit:hover,
-.omniguide-feedback__submit:focus,
-.omniguide-feedback__submit:active,
-.omniguide-privacy__switch:hover,
-.omniguide-privacy__switch:focus,
-.omniguide-privacy__switch:active {
+.omniguide .omniguide-cr-questionnaire__close:hover, .omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active, .omniguide .omniguide-cr-ask__close:hover, .omniguide .omniguide-cr-ask__close:focus, .omniguide .omniguide-cr-ask__close:active, .omniguide .omniguide-chat__ask-btn:hover, .omniguide .omniguide-chat__ask-btn:focus, .omniguide .omniguide-chat__ask-btn:active, .omniguide .omniguide-chat__go-btn:hover, .omniguide .omniguide-chat__go-btn:focus, .omniguide .omniguide-chat__go-btn:active, .omniguide .omniguide-modal__close-btn:hover, .omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-query-row:hover, .omniguide .omniguide-query-row:focus, .omniguide .omniguide-query-row:active, .omniguide .omniguide-srp__clear:hover, .omniguide .omniguide-srp__clear:focus, .omniguide .omniguide-srp__clear:active, .omniguide .omniguide-sheet__close:hover, .omniguide .omniguide-sheet__close:focus, .omniguide .omniguide-sheet__close:active, .omniguide .omniguide-sheet__ask-open:hover, .omniguide .omniguide-sheet__ask-open:focus, .omniguide .omniguide-sheet__ask-open:active, .omniguide .omniguide-sheet__chip:hover, .omniguide .omniguide-sheet__chip:focus, .omniguide .omniguide-sheet__chip:active, .omniguide .omniguide-sheet__back:hover, .omniguide .omniguide-sheet__back:focus, .omniguide .omniguide-sheet__back:active, .omniguide .omniguide-sheet__all:hover, .omniguide .omniguide-sheet__all:focus, .omniguide .omniguide-sheet__all:active, .omniguide .omniguide-sheet__link:hover, .omniguide .omniguide-sheet__link:focus, .omniguide .omniguide-sheet__link:active, .omniguide .omniguide-sheet__suggestion:hover, .omniguide .omniguide-sheet__suggestion:focus, .omniguide .omniguide-sheet__suggestion:active, .omniguide .omniguide-sheet__turn:hover, .omniguide .omniguide-sheet__turn:focus, .omniguide .omniguide-sheet__turn:active, .omniguide .omniguide-chat__clear-btn:hover, .omniguide .omniguide-chat__clear-btn:focus, .omniguide .omniguide-chat__clear-btn:active, .omniguide .omniguide-pr-review-insights__chevron-btn:hover, .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active, .omniguide .omniguide-privacy__toggle:hover, .omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active, .omniguide .omniguide-privacy__link:hover, .omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active, .omniguide .omniguide-cr-ask__back:hover, .omniguide .omniguide-cr-ask__back:focus, .omniguide .omniguide-cr-ask__back:active, .omniguide .omniguide-ta-bar__all:hover, .omniguide .omniguide-ta-bar__all:focus, .omniguide .omniguide-ta-bar__all:active, .omniguide .omniguide-ta-bar__ask:hover, .omniguide .omniguide-ta-bar__ask:focus, .omniguide .omniguide-ta-bar__ask:active, .omniguide .omniguide-quick-filters__pill:hover, .omniguide .omniguide-quick-filters__pill:focus, .omniguide .omniguide-quick-filters__pill:active, .omniguide .omniguide-chat__chip-remove:hover, .omniguide .omniguide-chat__chip-remove:focus, .omniguide .omniguide-chat__chip-remove:active, .omniguide .omniguide-chat__nav-btn:hover, .omniguide .omniguide-chat__nav-btn:focus, .omniguide .omniguide-chat__nav-btn:active, .omniguide .omniguide-chat__submit-btn:hover, .omniguide .omniguide-chat__submit-btn:focus, .omniguide .omniguide-chat__submit-btn:active, .omniguide .omniguide-feedback__submit:hover, .omniguide .omniguide-feedback__submit:focus, .omniguide .omniguide-feedback__submit:active, .omniguide .omniguide-privacy__switch:hover, .omniguide .omniguide-privacy__switch:focus, .omniguide .omniguide-privacy__switch:active {
   border: 0;
 }
 
-.omniguide-privacy__toggle:focus, .omniguide-privacy__toggle:active,
-.omniguide-privacy__link:focus,
-.omniguide-privacy__link:active,
-.omniguide-cr-ask__back:focus,
-.omniguide-cr-ask__back:active,
-.omniguide-ta-bar__all:focus,
-.omniguide-ta-bar__all:active,
-.omniguide-ta-bar__ask:focus,
-.omniguide-ta-bar__ask:active,
-.omniguide-chat__nav-btn:focus,
-.omniguide-chat__nav-btn:active {
+.omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active, .omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active, .omniguide .omniguide-cr-ask__back:focus, .omniguide .omniguide-cr-ask__back:active, .omniguide .omniguide-ta-bar__all:focus, .omniguide .omniguide-ta-bar__all:active, .omniguide .omniguide-ta-bar__ask:focus, .omniguide .omniguide-ta-bar__ask:active, .omniguide .omniguide-chat__nav-btn:focus, .omniguide .omniguide-chat__nav-btn:active {
   background: transparent;
 }
 
-.omniguide-privacy__toggle:hover,
-.omniguide-privacy__link:hover,
-.omniguide-cr-ask__back:hover,
-.omniguide-ta-bar__all:hover,
-.omniguide-ta-bar__ask:hover {
+.omniguide .omniguide-privacy__toggle:hover,
+.omniguide .omniguide-privacy__link:hover,
+.omniguide .omniguide-cr-ask__back:hover,
+.omniguide .omniguide-ta-bar__all:hover,
+.omniguide .omniguide-ta-bar__ask:hover {
   background: transparent;
 }
 
-.omniguide-chat__ask-btn:focus, .omniguide-chat__ask-btn:active {
+.omniguide .omniguide-chat__ask-btn:focus, .omniguide .omniguide-chat__ask-btn:active {
   background: var(--omniguide-grey-near-black);
   color: #fff;
 }
 
-.omniguide-chat__go-btn:focus, .omniguide-chat__go-btn:active {
+.omniguide .omniguide-chat__go-btn:focus, .omniguide .omniguide-chat__go-btn:active {
   background: var(--omniguide-color-accent);
   color: var(--omniguide-color-accent-contrast, #fff);
 }
 
-.omniguide-chat__go-btn--active:hover {
+.omniguide .omniguide-chat__go-btn--active:hover {
   background: var(--omniguide-color-accent-strong, var(--omniguide-color-accent));
   color: var(--omniguide-color-accent-contrast, #fff);
 }
 
-.omniguide-sheet__chip:hover, .omniguide-sheet__chip:focus, .omniguide-sheet__chip:active,
-.omniguide-sheet__close:hover,
-.omniguide-sheet__close:focus,
-.omniguide-sheet__close:active {
+.omniguide .omniguide-sheet__chip:hover, .omniguide .omniguide-sheet__chip:focus, .omniguide .omniguide-sheet__chip:active, .omniguide .omniguide-sheet__close:hover, .omniguide .omniguide-sheet__close:focus, .omniguide .omniguide-sheet__close:active {
   background: var(--omniguide-sheet-surface);
   color: var(--omniguide-sheet-ink);
 }
 
-.omniguide-sheet__ask-open:hover, .omniguide-sheet__ask-open:focus, .omniguide-sheet__ask-open:active,
-.omniguide-sheet__back:hover,
-.omniguide-sheet__back:focus,
-.omniguide-sheet__back:active,
-.omniguide-sheet__link:hover,
-.omniguide-sheet__link:focus,
-.omniguide-sheet__link:active,
-.omniguide-sheet__suggestion:hover,
-.omniguide-sheet__suggestion:focus,
-.omniguide-sheet__suggestion:active,
-.omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:hover,
-.omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:focus,
-.omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:active {
+.omniguide .omniguide-sheet__ask-open:hover, .omniguide .omniguide-sheet__ask-open:focus, .omniguide .omniguide-sheet__ask-open:active, .omniguide .omniguide-sheet__back:hover, .omniguide .omniguide-sheet__back:focus, .omniguide .omniguide-sheet__back:active, .omniguide .omniguide-sheet__link:hover, .omniguide .omniguide-sheet__link:focus, .omniguide .omniguide-sheet__link:active, .omniguide .omniguide-sheet__suggestion:hover, .omniguide .omniguide-sheet__suggestion:focus, .omniguide .omniguide-sheet__suggestion:active, .omniguide .omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:hover, .omniguide .omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:focus, .omniguide .omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:active {
   background: transparent;
   color: var(--omniguide-sheet-ink);
 }
 
-.omniguide-sheet__all:hover, .omniguide-sheet__all:focus, .omniguide-sheet__all:active {
+.omniguide .omniguide-sheet__all:hover, .omniguide .omniguide-sheet__all:focus, .omniguide .omniguide-sheet__all:active {
   background: var(--omniguide-sheet-cta);
   color: var(--omniguide-sheet-cta-ink);
 }
 
-.omniguide-sheet__tile-link:hover, .omniguide-sheet__tile-link:focus, .omniguide-sheet__tile-link:active {
+.omniguide .omniguide-sheet__tile-link:hover, .omniguide .omniguide-sheet__tile-link:focus, .omniguide .omniguide-sheet__tile-link:active {
   color: inherit;
 }
 
-.omniguide-sheet__turn:hover, .omniguide-sheet__turn:focus, .omniguide-sheet__turn:active {
+.omniguide .omniguide-sheet__turn:hover, .omniguide .omniguide-sheet__turn:focus, .omniguide .omniguide-sheet__turn:active {
   background: transparent;
   color: var(--omniguide-sheet-muted);
 }
-.omniguide-sheet__turn[aria-current]:hover, .omniguide-sheet__turn[aria-current]:focus, .omniguide-sheet__turn[aria-current]:active {
+.omniguide .omniguide-sheet__turn[aria-current]:hover, .omniguide .omniguide-sheet__turn[aria-current]:focus, .omniguide .omniguide-sheet__turn[aria-current]:active {
   color: var(--omniguide-sheet-ink);
 }
 
-.omniguide-cq__option:not([data-selected=true]):hover, .omniguide-cq__option:not([data-selected=true]):focus, .omniguide-cq__option:not([data-selected=true]):active {
+.omniguide .omniguide-cq__option:not([data-selected=true]):hover, .omniguide .omniguide-cq__option:not([data-selected=true]):focus, .omniguide .omniguide-cq__option:not([data-selected=true]):active {
   color: var(--omniguide-text-heading);
 }
 
-.omniguide-pr-review-insights__chevron-btn:focus, .omniguide-pr-review-insights__chevron-btn:active {
+.omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active {
   background: transparent;
 }
-.omniguide-pr-review-insights__chevron-btn:hover, .omniguide-pr-review-insights__chevron-btn:focus, .omniguide-pr-review-insights__chevron-btn:active {
+.omniguide .omniguide-pr-review-insights__chevron-btn:hover, .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active {
   color: var(--omniguide-text-secondary);
 }
-.omniguide-pr-review-insights__chevron-btn:hover {
+.omniguide .omniguide-pr-review-insights__chevron-btn:hover {
   background-color: color-mix(in srgb, var(--omniguide-text-heading) 5%, transparent);
 }
 
-.omniguide-sheet__ask-open:hover {
+.omniguide .omniguide-sheet__ask-open:hover {
   background: var(--omniguide-sheet-surface);
 }
 
-.omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:hover {
+.omniguide .omniguide-modal__overlay--sheet .omniguide-chat__clear-btn:hover {
   background: color-mix(in srgb, var(--omniguide-sheet-ink) 8%, transparent);
 }
 
-.omniguide-chat__go-btn--active:focus-visible {
+.omniguide .omniguide-chat__go-btn--active:focus-visible {
   outline-color: #191919;
 }
 
-.omniguide-cr-questionnaire__close:focus, .omniguide-cr-questionnaire__close:active,
-.omniguide-modal__close-btn:focus,
-.omniguide-modal__close-btn:active,
-.omniguide-feedback__button:focus,
-.omniguide-feedback__button:active {
+.omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active, .omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-feedback__button:focus, .omniguide .omniguide-feedback__button:active {
   color: var(--omniguide-text-secondary);
 }
 
-.omniguide-cr-questionnaire__close:focus, .omniguide-cr-questionnaire__close:active {
+.omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active {
   background: transparent;
 }
 
-.omniguide-feedback__button:focus, .omniguide-feedback__button:active {
+.omniguide .omniguide-feedback__button:focus, .omniguide .omniguide-feedback__button:active {
   background: #fff;
 }
 
-.omniguide-query-row:focus, .omniguide-query-row:active {
+.omniguide .omniguide-query-row:focus, .omniguide .omniguide-query-row:active {
   background: var(--omniguide-grey-lightest);
 }
 
-.omniguide-privacy__toggle:focus, .omniguide-privacy__toggle:active {
+.omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active {
   color: var(--omniguide-grey-dark);
 }
 
-.omniguide-privacy__toggle:hover {
+.omniguide .omniguide-privacy__toggle:hover {
   color: var(--omniguide-text-heading);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.omniguide-privacy__link:focus, .omniguide-privacy__link:active {
+.omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active {
   color: var(--omniguide-grey-darker);
 }
