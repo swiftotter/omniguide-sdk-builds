@@ -1,5 +1,5 @@
-import { al, am } from "./shared-BITFGHVu.js";
+import { an, ao } from "./shared-gHoABF_e.js";
 export {
-  al as getVersion,
-  am as init
+  an as getVersion,
+  ao as init
 };
