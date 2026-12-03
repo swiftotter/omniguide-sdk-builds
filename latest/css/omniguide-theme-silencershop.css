@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.16.0 */
+/*! @swiftotter/omniguide-styles v0.17.0 */
 :root,
 .omniguide {
   --omniguide-color-primary: #191919;
@@ -11,9 +11,7 @@
   --omniguide-color-accent-contrast: #fff;
   --omniguide-ring-accent: rgba(213, 28, 41, 0.22);
   --omniguide-color-discount: #d51c29;
-  --omniguide-grey-near-black: #191919;
   --omniguide-text-heading: #191919;
-  --omniguide-text-dark: #191919;
   --omniguide-text-base: #191919;
   --omniguide-text-link: #d51c29;
   --omniguide-text-secondary: #646464;
@@ -34,7 +32,6 @@
   --omniguide-radius-xl: 12px;
   --omniguide-radius-chip: 6px;
   --omniguide-color-guide-accent: #d51c29;
-  --omniguide-color-guide-accent-contrast: #fff;
   --omniguide-color-guide-mark: #d51c29;
 }
 
@@ -59,8 +56,7 @@
   overflow: hidden;
 }
 
-.omniguide.omniguide .omniguide-cr-ask__mark:has(.omniguide-cr-ask__mark-img),
-.omniguide.omniguide .omniguide-cr-results__brand-mark:has(.omniguide-cr-results__brand-mark-img) {
+.omniguide.omniguide .omniguide-cr-ask__mark:has(.omniguide-cr-ask__mark-img) {
   width: 40px;
   height: 40px;
   flex: 0 0 40px;
@@ -74,24 +70,20 @@
 }
 
 .omniguide.omniguide .omniguide-cr-questionnaire-teaser .omniguide-cr-questionnaire-teaser__mark-img,
-.omniguide.omniguide .omniguide-cr-ask__mark .omniguide-cr-ask__mark-img,
-.omniguide.omniguide .omniguide-cr-results__brand-mark .omniguide-cr-results__brand-mark-img {
+.omniguide.omniguide .omniguide-cr-ask__mark .omniguide-cr-ask__mark-img {
   width: 58%;
   height: 58%;
   max-width: none;
   object-fit: contain;
 }
 
-.omniguide.omniguide .omniguide-cr-questionnaire__logo,
-.omniguide.omniguide .omniguide-cr-questionnaire--band .omniguide-cr-questionnaire__logo {
+.omniguide.omniguide .omniguide-dq__avatar {
+  background: #d51c29;
+}
+
+.omniguide.omniguide .omniguide-dq__logo {
   width: 18px;
   height: 18px;
-  max-width: none;
-  box-sizing: content-box;
-  padding: 7px;
-  border-radius: 50%;
-  background: #d51c29;
-  object-fit: contain;
 }
 
 .omniguide.omniguide .omniguide-cr-questionnaire-teaser,
@@ -120,11 +112,11 @@
   border-radius: 6px;
 }
 
-.omniguide.omniguide .omniguide-cr-questionnaire__title {
+.omniguide.omniguide .omniguide-dq__question {
   font-weight: 700;
 }
 
-.omniguide.omniguide .omniguide-pr-option-pill,
+.omniguide.omniguide .omniguide-dq__option,
 .omniguide.omniguide .omniguide-pr-cfq__field {
   border-radius: 6px;
 }
@@ -414,7 +406,7 @@
 }
 .omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-list__facet input[type=number]:focus-visible,
 .omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-list__price-input:focus-visible {
-  border-color: var(--omniguide-color-action, #1f2937);
+  border-color: var(--_og-action, #1f2937);
 }
 .omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-list__facet input[type=number][aria-invalid=true],
 .omniguide .omniguide-product-list.omniguide-product-list .omniguide-product-list__price-input[aria-invalid=true] {
@@ -698,7 +690,7 @@
   border-radius: 6px;
 }
 
-.omniguide .omniguide-cr-questionnaire__close:hover, .omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active, .omniguide .omniguide-cr-ask__close:hover, .omniguide .omniguide-cr-ask__close:focus, .omniguide .omniguide-cr-ask__close:active, .omniguide .omniguide-chat__ask-btn:hover, .omniguide .omniguide-chat__ask-btn:focus, .omniguide .omniguide-chat__ask-btn:active, .omniguide .omniguide-chat__go-btn:hover, .omniguide .omniguide-chat__go-btn:focus, .omniguide .omniguide-chat__go-btn:active, .omniguide .omniguide-modal__close-btn:hover, .omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-query-row:hover, .omniguide .omniguide-query-row:focus, .omniguide .omniguide-query-row:active, .omniguide .omniguide-srp__clear:hover, .omniguide .omniguide-srp__clear:focus, .omniguide .omniguide-srp__clear:active, .omniguide .omniguide-sheet__close:hover, .omniguide .omniguide-sheet__close:focus, .omniguide .omniguide-sheet__close:active, .omniguide .omniguide-sheet__ask-open:hover, .omniguide .omniguide-sheet__ask-open:focus, .omniguide .omniguide-sheet__ask-open:active, .omniguide .omniguide-sheet__chip:hover, .omniguide .omniguide-sheet__chip:focus, .omniguide .omniguide-sheet__chip:active, .omniguide .omniguide-sheet__back:hover, .omniguide .omniguide-sheet__back:focus, .omniguide .omniguide-sheet__back:active, .omniguide .omniguide-sheet__all:hover, .omniguide .omniguide-sheet__all:focus, .omniguide .omniguide-sheet__all:active, .omniguide .omniguide-sheet__link:hover, .omniguide .omniguide-sheet__link:focus, .omniguide .omniguide-sheet__link:active, .omniguide .omniguide-sheet__suggestion:hover, .omniguide .omniguide-sheet__suggestion:focus, .omniguide .omniguide-sheet__suggestion:active, .omniguide .omniguide-sheet__turn:hover, .omniguide .omniguide-sheet__turn:focus, .omniguide .omniguide-sheet__turn:active, .omniguide .omniguide-chat__clear-btn:hover, .omniguide .omniguide-chat__clear-btn:focus, .omniguide .omniguide-chat__clear-btn:active, .omniguide .omniguide-pr-review-insights__chevron-btn:hover, .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active, .omniguide .omniguide-privacy__toggle:hover, .omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active, .omniguide .omniguide-privacy__link:hover, .omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active, .omniguide .omniguide-cr-ask__back:hover, .omniguide .omniguide-cr-ask__back:focus, .omniguide .omniguide-cr-ask__back:active, .omniguide .omniguide-ta-bar__all:hover, .omniguide .omniguide-ta-bar__all:focus, .omniguide .omniguide-ta-bar__all:active, .omniguide .omniguide-ta-bar__ask:hover, .omniguide .omniguide-ta-bar__ask:focus, .omniguide .omniguide-ta-bar__ask:active, .omniguide .omniguide-quick-filters__pill:hover, .omniguide .omniguide-quick-filters__pill:focus, .omniguide .omniguide-quick-filters__pill:active, .omniguide .omniguide-chat__chip-remove:hover, .omniguide .omniguide-chat__chip-remove:focus, .omniguide .omniguide-chat__chip-remove:active, .omniguide .omniguide-chat__nav-btn:hover, .omniguide .omniguide-chat__nav-btn:focus, .omniguide .omniguide-chat__nav-btn:active, .omniguide .omniguide-chat__submit-btn:hover, .omniguide .omniguide-chat__submit-btn:focus, .omniguide .omniguide-chat__submit-btn:active, .omniguide .omniguide-feedback__submit:hover, .omniguide .omniguide-feedback__submit:focus, .omniguide .omniguide-feedback__submit:active, .omniguide .omniguide-privacy__switch:hover, .omniguide .omniguide-privacy__switch:focus, .omniguide .omniguide-privacy__switch:active {
+.omniguide .omniguide-cr-ask__close:hover, .omniguide .omniguide-cr-ask__close:focus, .omniguide .omniguide-cr-ask__close:active, .omniguide .omniguide-chat__ask-btn:hover, .omniguide .omniguide-chat__ask-btn:focus, .omniguide .omniguide-chat__ask-btn:active, .omniguide .omniguide-chat__go-btn:hover, .omniguide .omniguide-chat__go-btn:focus, .omniguide .omniguide-chat__go-btn:active, .omniguide .omniguide-modal__close-btn:hover, .omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-query-row:hover, .omniguide .omniguide-query-row:focus, .omniguide .omniguide-query-row:active, .omniguide .omniguide-srp__clear:hover, .omniguide .omniguide-srp__clear:focus, .omniguide .omniguide-srp__clear:active, .omniguide .omniguide-sheet__close:hover, .omniguide .omniguide-sheet__close:focus, .omniguide .omniguide-sheet__close:active, .omniguide .omniguide-sheet__ask-open:hover, .omniguide .omniguide-sheet__ask-open:focus, .omniguide .omniguide-sheet__ask-open:active, .omniguide .omniguide-sheet__chip:hover, .omniguide .omniguide-sheet__chip:focus, .omniguide .omniguide-sheet__chip:active, .omniguide .omniguide-sheet__back:hover, .omniguide .omniguide-sheet__back:focus, .omniguide .omniguide-sheet__back:active, .omniguide .omniguide-sheet__all:hover, .omniguide .omniguide-sheet__all:focus, .omniguide .omniguide-sheet__all:active, .omniguide .omniguide-sheet__link:hover, .omniguide .omniguide-sheet__link:focus, .omniguide .omniguide-sheet__link:active, .omniguide .omniguide-sheet__suggestion:hover, .omniguide .omniguide-sheet__suggestion:focus, .omniguide .omniguide-sheet__suggestion:active, .omniguide .omniguide-sheet__turn:hover, .omniguide .omniguide-sheet__turn:focus, .omniguide .omniguide-sheet__turn:active, .omniguide .omniguide-chat__clear-btn:hover, .omniguide .omniguide-chat__clear-btn:focus, .omniguide .omniguide-chat__clear-btn:active, .omniguide .omniguide-pr-review-insights__chevron-btn:hover, .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active, .omniguide .omniguide-privacy__toggle:hover, .omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active, .omniguide .omniguide-privacy__link:hover, .omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active, .omniguide .omniguide-cr-ask__back:hover, .omniguide .omniguide-cr-ask__back:focus, .omniguide .omniguide-cr-ask__back:active, .omniguide .omniguide-ta-bar__all:hover, .omniguide .omniguide-ta-bar__all:focus, .omniguide .omniguide-ta-bar__all:active, .omniguide .omniguide-ta-bar__ask:hover, .omniguide .omniguide-ta-bar__ask:focus, .omniguide .omniguide-ta-bar__ask:active, .omniguide .omniguide-quick-filters__pill:hover, .omniguide .omniguide-quick-filters__pill:focus, .omniguide .omniguide-quick-filters__pill:active, .omniguide .omniguide-chat__chip-remove:hover, .omniguide .omniguide-chat__chip-remove:focus, .omniguide .omniguide-chat__chip-remove:active, .omniguide .omniguide-chat__nav-btn:hover, .omniguide .omniguide-chat__nav-btn:focus, .omniguide .omniguide-chat__nav-btn:active, .omniguide .omniguide-chat__submit-btn:hover, .omniguide .omniguide-chat__submit-btn:focus, .omniguide .omniguide-chat__submit-btn:active, .omniguide .omniguide-feedback__submit:hover, .omniguide .omniguide-feedback__submit:focus, .omniguide .omniguide-feedback__submit:active, .omniguide .omniguide-privacy__switch:hover, .omniguide .omniguide-privacy__switch:focus, .omniguide .omniguide-privacy__switch:active {
   border: 0;
 }
 
@@ -715,18 +707,18 @@
 }
 
 .omniguide .omniguide-chat__ask-btn:focus, .omniguide .omniguide-chat__ask-btn:active {
-  background: var(--omniguide-grey-near-black);
-  color: #fff;
+  background: var(--_og-action);
+  color: var(--_og-action-text);
 }
 
 .omniguide .omniguide-chat__go-btn:focus, .omniguide .omniguide-chat__go-btn:active {
-  background: var(--omniguide-color-accent);
-  color: var(--omniguide-color-accent-contrast, #fff);
+  background: var(--_og-action);
+  color: var(--_og-action-text);
 }
 
 .omniguide .omniguide-chat__go-btn--active:hover {
-  background: var(--omniguide-color-accent-strong, var(--omniguide-color-accent));
-  color: var(--omniguide-color-accent-contrast, #fff);
+  background: var(--_og-action-hover);
+  color: var(--_og-action-text);
 }
 
 .omniguide .omniguide-sheet__chip:hover, .omniguide .omniguide-sheet__chip:focus, .omniguide .omniguide-sheet__chip:active, .omniguide .omniguide-sheet__close:hover, .omniguide .omniguide-sheet__close:focus, .omniguide .omniguide-sheet__close:active {
@@ -740,8 +732,8 @@
 }
 
 .omniguide .omniguide-sheet__all:hover, .omniguide .omniguide-sheet__all:focus, .omniguide .omniguide-sheet__all:active {
-  background: var(--omniguide-sheet-cta);
-  color: var(--omniguide-sheet-cta-ink);
+  background: var(--_og-action);
+  color: var(--_og-action-text);
 }
 
 .omniguide .omniguide-sheet__tile-link:hover, .omniguide .omniguide-sheet__tile-link:focus, .omniguide .omniguide-sheet__tile-link:active {
@@ -757,17 +749,17 @@
 }
 
 .omniguide .omniguide-cq__option:not([data-selected=true]):hover, .omniguide .omniguide-cq__option:not([data-selected=true]):focus, .omniguide .omniguide-cq__option:not([data-selected=true]):active {
-  color: var(--omniguide-text-heading);
+  color: var(--_og-heading);
 }
 
 .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active {
   background: transparent;
 }
 .omniguide .omniguide-pr-review-insights__chevron-btn:hover, .omniguide .omniguide-pr-review-insights__chevron-btn:focus, .omniguide .omniguide-pr-review-insights__chevron-btn:active {
-  color: var(--omniguide-text-secondary);
+  color: var(--_og-text-secondary);
 }
 .omniguide .omniguide-pr-review-insights__chevron-btn:hover {
-  background-color: color-mix(in srgb, var(--omniguide-text-heading) 5%, transparent);
+  background-color: color-mix(in srgb, var(--_og-heading) 5%, transparent);
 }
 
 .omniguide .omniguide-sheet__ask-open:hover {
@@ -782,12 +774,8 @@
   outline-color: #191919;
 }
 
-.omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active, .omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-feedback__button:focus, .omniguide .omniguide-feedback__button:active {
-  color: var(--omniguide-text-secondary);
-}
-
-.omniguide .omniguide-cr-questionnaire__close:focus, .omniguide .omniguide-cr-questionnaire__close:active {
-  background: transparent;
+.omniguide .omniguide-modal__close-btn:focus, .omniguide .omniguide-modal__close-btn:active, .omniguide .omniguide-feedback__button:focus, .omniguide .omniguide-feedback__button:active {
+  color: var(--_og-text-secondary);
 }
 
 .omniguide .omniguide-feedback__button:focus, .omniguide .omniguide-feedback__button:active {
@@ -799,15 +787,15 @@
 }
 
 .omniguide .omniguide-privacy__toggle:focus, .omniguide .omniguide-privacy__toggle:active {
-  color: var(--omniguide-grey-dark);
+  color: var(--_og-text-secondary);
 }
 
 .omniguide .omniguide-privacy__toggle:hover {
-  color: var(--omniguide-text-heading);
+  color: var(--_og-heading);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .omniguide .omniguide-privacy__link:focus, .omniguide .omniguide-privacy__link:active {
-  color: var(--omniguide-grey-darker);
+  color: var(--_og-text-secondary);
 }
