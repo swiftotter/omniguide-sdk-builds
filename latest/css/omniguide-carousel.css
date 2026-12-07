@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.17.0 */
+/*! @swiftotter/omniguide-styles v0.18.0 */
 :root {
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
@@ -274,7 +274,7 @@
   font-family: var(--omniguide-font-heading);
 }
 
-.omniguide .omniguide-product-tile {
+.omniguide.omniguide .omniguide-product-tile {
   --omniguide-product-tile-image-aspect: 1 / 1;
   --omniguide-product-tile-image-fit: cover;
   --omniguide-product-tile-radius: var(--omniguide-radius-md, 8px);
@@ -295,21 +295,21 @@
   border-radius: var(--omniguide-product-tile-radius);
   transition: border-color 180ms ease, box-shadow 180ms ease;
 }
-.omniguide .omniguide-product-tile:hover {
+.omniguide.omniguide .omniguide-product-tile:hover {
   border-color: var(--_og-action);
   box-shadow: var(--omniguide-shadow-sm, 0 1px 2px 0 var(--_og-shadow-faint));
 }
-.omniguide .omniguide-product-tile:focus-within {
+.omniguide.omniguide .omniguide-product-tile:focus-within {
   border-color: var(--_og-action);
   outline: 2px solid var(--_og-action);
   outline-offset: 2px;
 }
-.omniguide .omniguide-product-tile__link {
+.omniguide.omniguide .omniguide-product-tile__link {
   display: contents;
   color: inherit;
   text-decoration: none;
 }
-.omniguide .omniguide-product-tile__image-wrap {
+.omniguide.omniguide .omniguide-product-tile__image-wrap {
   position: relative;
   display: block;
   aspect-ratio: var(--omniguide-product-tile-image-aspect);
@@ -317,7 +317,7 @@
   border-radius: var(--omniguide-product-tile-radius);
   background: var(--_og-surface-muted);
 }
-.omniguide .omniguide-product-tile__image {
+.omniguide.omniguide .omniguide-product-tile__image {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -325,19 +325,19 @@
   object-fit: var(--omniguide-product-tile-image-fit);
   transition: opacity 150ms ease-out;
 }
-.omniguide .omniguide-product-tile__image--alt {
+.omniguide.omniguide .omniguide-product-tile__image--alt {
   opacity: 0;
 }
-.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--primary {
+.omniguide.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--primary {
   opacity: 0;
 }
-.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--primary:only-child {
+.omniguide.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--primary:only-child {
   opacity: 1;
 }
-.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--alt {
+.omniguide.omniguide .omniguide-product-tile:hover .omniguide-product-tile__image--alt {
   opacity: 1;
 }
-.omniguide .omniguide-product-tile__brand {
+.omniguide.omniguide .omniguide-product-tile__brand {
   margin: 0;
   font-size: var(--omniguide-font-size-xs, 0.75rem);
   font-weight: var(--omniguide-font-weight-medium, 500);
@@ -346,7 +346,7 @@
   text-transform: uppercase;
   color: var(--_og-text-secondary);
 }
-.omniguide .omniguide-product-tile__name {
+.omniguide.omniguide .omniguide-product-tile__name {
   margin: 0;
   font-size: var(--omniguide-font-size-md, 0.9375rem);
   font-weight: var(--omniguide-font-weight-medium, 500);
@@ -358,7 +358,7 @@
   -webkit-line-clamp: 2;
   overflow: hidden;
 }
-.omniguide .omniguide-product-tile__save-badge {
+.omniguide.omniguide .omniguide-product-tile__save-badge {
   position: absolute;
   top: var(--omniguide-product-tile-padding);
   left: var(--omniguide-product-tile-padding);
@@ -378,7 +378,7 @@
   pointer-events: none;
   white-space: nowrap;
 }
-.omniguide .omniguide-product-tile__flags {
+.omniguide.omniguide .omniguide-product-tile__flags {
   position: absolute;
   top: calc(var(--omniguide-product-tile-padding) + var(--omniguide-product-tile-flags-offset, 0px));
   left: var(--omniguide-product-tile-padding);
@@ -398,7 +398,7 @@
   font-size: 0.75rem;
   letter-spacing: 0.12em;
 }
-.omniguide .omniguide-product-tile__save-badge ~ .omniguide-product-tile__flags {
+.omniguide.omniguide .omniguide-product-tile__save-badge ~ .omniguide-product-tile__flags {
   --omniguide-product-tile-flags-offset: calc(var(--omniguide-product-tile-save-height) + 4px);
 }
 .omniguide.omniguide .omniguide-product-tile__flag {
@@ -438,31 +438,31 @@
   list-style: none;
   min-width: 0;
 }
-.omniguide .omniguide-product-tile__price {
+.omniguide.omniguide .omniguide-product-tile__price {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   align-items: baseline;
   margin-bottom: auto;
 }
-.omniguide .omniguide-product-tile__price-current {
+.omniguide.omniguide .omniguide-product-tile__price-current {
   font-size: var(--omniguide-font-size-md, 1rem);
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--_og-heading);
 }
-.omniguide .omniguide-product-tile__price-msrp,
-.omniguide .omniguide-product-tile__price-was {
+.omniguide.omniguide .omniguide-product-tile__price-msrp,
+.omniguide.omniguide .omniguide-product-tile__price-was {
   color: var(--_og-text-secondary);
   text-decoration: line-through;
   text-decoration-thickness: 1px;
   font-size: var(--omniguide-font-size-sm, 0.875rem);
   font-weight: 400;
 }
-.omniguide .omniguide-product-tile__price--sale .omniguide-product-tile__price-current {
+.omniguide.omniguide .omniguide-product-tile__price--sale .omniguide-product-tile__price-current {
   color: var(--_og-sale);
 }
-.omniguide .omniguide-product-tile__swatches {
+.omniguide.omniguide .omniguide-product-tile__swatches {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
@@ -470,7 +470,7 @@
   padding: 0;
   list-style: none;
 }
-.omniguide .omniguide-product-tile__swatch {
+.omniguide.omniguide .omniguide-product-tile__swatch {
   display: flex;
   align-items: center;
   gap: 4px;
@@ -480,17 +480,17 @@
   background: transparent;
   cursor: pointer;
 }
-.omniguide .omniguide-product-tile__swatch--selected {
+.omniguide.omniguide .omniguide-product-tile__swatch--selected {
   border-color: var(--_og-brand);
   box-shadow: 0 0 0 1px var(--_og-brand);
 }
-.omniguide .omniguide-product-tile__swatch-image {
+.omniguide.omniguide .omniguide-product-tile__swatch-image {
   width: 24px;
   height: 24px;
   object-fit: cover;
   border-radius: 2px;
 }
-.omniguide .omniguide-product-tile__swatch-label {
+.omniguide.omniguide .omniguide-product-tile__swatch-label {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -501,16 +501,16 @@
   white-space: nowrap;
   border: 0;
 }
-.omniguide .omniguide-product-tile--skeleton {
+.omniguide.omniguide .omniguide-product-tile--skeleton {
   pointer-events: none;
 }
-.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__image-wrap--skeleton {
+.omniguide.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__image-wrap--skeleton {
   background: linear-gradient(90deg, var(--_og-skeleton) 25%, var(--_og-surface-muted) 50%, var(--_og-skeleton) 75%);
   background-size: 200% 100%;
   animation: omniguide-product-tile-shimmer 1.4s ease-in-out infinite;
 }
-.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__name--skeleton,
-.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__price--skeleton {
+.omniguide.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__name--skeleton,
+.omniguide.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__price--skeleton {
   display: block;
   height: 12px;
   border-radius: 4px;
@@ -518,10 +518,10 @@
   background-size: 200% 100%;
   animation: omniguide-product-tile-shimmer 1.4s ease-in-out infinite;
 }
-.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__name--skeleton {
+.omniguide.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__name--skeleton {
   width: 70%;
 }
-.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__price--skeleton {
+.omniguide.omniguide .omniguide-product-tile--skeleton .omniguide-product-tile__price--skeleton {
   width: 40%;
 }
 @keyframes omniguide-product-tile-shimmer {
