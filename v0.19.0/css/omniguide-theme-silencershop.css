@@ -1,0 +1,37 @@
+/*! @swiftotter/omniguide-styles v0.19.0 */
+:root {
+  --omniguide-color-primary: #191919;
+  --omniguide-color-on-primary: #fff;
+  --omniguide-color-action: #d51c29;
+  --omniguide-color-action-hover: #b0151f;
+  --omniguide-color-action-text: #fff;
+  --omniguide-color-accent: #d51c29;
+  --omniguide-color-accent-strong: #b0151f;
+  --omniguide-color-accent-contrast: #fff;
+  --omniguide-ring-accent: rgba(213, 28, 41, 0.22);
+  --omniguide-color-discount: #d51c29;
+  --omniguide-text-heading: #191919;
+  --omniguide-text-base: #191919;
+  --omniguide-text-link: #d51c29;
+  --omniguide-text-secondary: #646464;
+  --omniguide-color-text-primary: #191919;
+  --omniguide-color-text-secondary: #646464;
+  --omniguide-grey-lightest: #fafafa;
+  --omniguide-color-surface: #fff;
+  --omniguide-color-surface-2: #fafafa;
+  --omniguide-color-border: #e8e5e2;
+  --omniguide-skeleton-fill: #f0f0f0;
+  --omniguide-border-control: #bcbcbc;
+  --omniguide-focus-ring-color: rgba(213, 28, 41, 0.4);
+  --omniguide-glow-primary: rgba(25, 25, 25, 0.2);
+  --omniguide-radius-sm: 4px;
+  --omniguide-radius-md: 6px;
+  --omniguide-radius-lg: 8px;
+  --omniguide-radius-xl: 12px;
+  --omniguide-radius-chip: 6px;
+  --omniguide-color-guide-accent: #d51c29;
+  --omniguide-color-guide-mark: #d51c29;
+  --omniguide-guide-mark-backing: #d51c29;
+  --omniguide-sheet-accent: #d51c29;
+  --omniguide-sheet-accent-ink: #fff;
+}

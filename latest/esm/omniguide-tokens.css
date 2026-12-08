@@ -1,5 +1,6 @@
-/*! @swiftotter/omniguide-styles v0.18.0 */
-:root {
+/*! @swiftotter/omniguide-styles v0.19.0 */
+:where(:root) {
+  --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
   --omniguide-radius-lg: 12px;
@@ -15,7 +16,7 @@
   --omniguide-corner-radius--M-L: var(--omniguide-radius-modal);
 }
 
-:root {
+:where(:root) {
   --omniguide-space-1: 4px;
   --omniguide-space-2: 8px;
   --omniguide-space-3: 12px;
@@ -33,7 +34,7 @@
   --omniguide-shadow-xl: 0 10px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
-:root {
+:where(:root) {
   --omniguide-font-family: inherit;
   --omniguide-font-heading: var(--omniguide-font-family);
   --omniguide-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -48,7 +49,7 @@
   --omniguide-text-size-small: 12px;
 }
 
-:root {
+:where(:root) {
   --omniguide-color-primary: #284734;
   --omniguide-color-white: #FFFFFF;
   --omniguide-color-black: #000000;
@@ -80,6 +81,7 @@
   --omniguide-blue-lighter: #DBEAFE;
   --omniguide-blue-border: #BFDBFE;
   --omniguide-blue-text: #1D4ED8;
+  --omniguide-color-guide-mark: #284734;
   --omniguide-price-pending-blur: 6px;
 }
 
@@ -216,5 +218,5 @@
 
 :where(:root) {
   --omniguide-color-flag-bg: rgba(255, 255, 255, 0.92);
-  --omniguide-color-flag-text: #1f2937;
+  --_og-flag-text: #1f2937;
 }
