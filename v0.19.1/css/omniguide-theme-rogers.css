@@ -1,0 +1,33 @@
+/*! @swiftotter/omniguide-styles v0.19.1 */
+:root {
+  --omniguide-color-primary: #041627;
+  --omniguide-color-text-primary: #1d1d1b;
+  --omniguide-color-text-secondary: #5b5b58;
+  --omniguide-color-surface: #ffffff;
+  --omniguide-color-surface-2: #f5f3ee;
+  --omniguide-color-border: #d8d4cb;
+  --omniguide-color-discount: #ce2b1e;
+  --omniguide-color-sale: #ce2b1e;
+  --omniguide-color-accent: #ff965a;
+  --omniguide-color-accent-strong: #f07f3c;
+  --omniguide-color-accent-contrast: #041627;
+  --omniguide-carousel-fade-color: #ffffff;
+  --omniguide-radius-md: 4px;
+  --omniguide-radius-sm: 2px;
+  --omniguide-carousel-card-radius: 4px;
+  --omniguide-guide-mark-backing: #041627;
+  --omniguide-product-tile-name-color: var(--omniguide-color-text-primary);
+  --omniguide-label-case: none;
+  --omniguide-rating-filled: #eb7100;
+  --omniguide-sheet-progress: var(--omniguide-color-accent-strong);
+  --omniguide-sheet-header-bg: var(--omniguide-color-primary);
+  --omniguide-sheet-header-ink: #ffffff;
+  --omniguide-sheet-header-muted: rgb(255 255 255 / 0.7);
+  --omniguide-sheet-header-surface: rgb(255 255 255 / 0.12);
+  --omniguide-sheet-header-accent: var(--omniguide-color-accent);
+  --omniguide-sheet-header-accent-ink: var(--omniguide-color-accent-contrast);
+  --omniguide-sheet-field-ink: #1d1d1b;
+  --omniguide-sheet-field-surface: #ffffff;
+  --omniguide-carousel-accent: rgb(0 84 166);
+  --omniguide-color-flag-text: #c8102e;
+}
