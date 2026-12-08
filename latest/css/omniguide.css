@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! @swiftotter/omniguide-styles v0.19.0 */
+/*! @swiftotter/omniguide-styles v0.19.1 */
 :where(:root) {
   --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
@@ -10059,6 +10059,14 @@
 .omniguide :is(.omniguide-dq, .omniguide-cr-results, .omniguide-pr-gear) .omniguide-dq__option[aria-pressed=true] {
   background: var(--_og-selected);
   color: var(--_og-selected-text);
+}
+.omniguide :is(.omniguide-dq, .omniguide-cr-results, .omniguide-pr-gear) .omniguide-dq__option-name,
+.omniguide :is(.omniguide-dq, .omniguide-cr-results, .omniguide-pr-gear) .omniguide-dq__option-catalog {
+  display: block;
+}
+.omniguide :is(.omniguide-dq, .omniguide-cr-results, .omniguide-pr-gear) .omniguide-dq__option-catalog {
+  font-size: 12px;
+  opacity: 0.75;
 }
 .omniguide :is(.omniguide-dq, .omniguide-cr-results, .omniguide-pr-gear) .omniguide-dq__option--other {
   color: var(--_og-brand);
