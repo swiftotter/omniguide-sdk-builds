@@ -1,5 +1,6 @@
-/*! @swiftotter/omniguide-styles v0.8.0 */
-:root {
+/*! @swiftotter/omniguide-styles v0.19.1 */
+:where(:root) {
+  --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
   --omniguide-radius-md: 8px;
   --omniguide-radius-lg: 12px;
@@ -15,7 +16,7 @@
   --omniguide-corner-radius--M-L: var(--omniguide-radius-modal);
 }
 
-:root {
+:where(:root) {
   --omniguide-space-1: 4px;
   --omniguide-space-2: 8px;
   --omniguide-space-3: 12px;
@@ -33,8 +34,9 @@
   --omniguide-shadow-xl: 0 10px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
-:root {
-  --omniguide-font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+:where(:root) {
+  --omniguide-font-family: inherit;
+  --omniguide-font-heading: var(--omniguide-font-family);
   --omniguide-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --omniguide-font-sans: var(--omniguide-font-family);
   --omniguide-text-size-h1: 25px;
@@ -47,15 +49,18 @@
   --omniguide-text-size-small: 12px;
 }
 
-:root {
-  --omniguide-color-primary: #3B82F6;
+:where(:root) {
+  --omniguide-color-primary: #284734;
   --omniguide-color-white: #FFFFFF;
   --omniguide-color-black: #000000;
-  --omniguide-text-base: #4A4A4A;
-  --omniguide-text-heading: #1F2937;
-  --omniguide-text-secondary: #6B7280;
-  --omniguide-text-link: #333333;
-  --omniguide-text-dark: #1F2937;
+  --omniguide-color-accent: #FF965A;
+  --omniguide-color-accent-strong: #F0824A;
+  --omniguide-color-accent-contrast: #16201A;
+  --omniguide-brandmark: url("data:image/svg+xml,%3Csvg width='600' height='583' viewBox='0 0 600 583' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M570.746 170.699C556.464 140.767 536.93 112.67 512.11 87.8792C487.29 63.0883 459.239 43.5494 429.315 29.2257C347.731 -9.74192 252.195 -9.74192 170.648 29.2257C140.725 43.5127 112.637 63.0516 87.853 87.8792C63.0695 112.707 43.5364 140.767 29.217 170.699C-9.73901 252.307 -9.73901 347.872 29.217 429.443C43.4997 459.376 63.0328 487.472 87.853 512.263L158.569 583L170.648 570.917L300 441.526L158.569 300.053L300 158.579L441.431 300.053L300 441.526L429.352 570.917L441.431 583L512.147 512.263C536.931 487.472 556.464 459.376 570.783 429.443C609.739 347.835 609.739 252.271 570.783 170.699H570.746Z' fill='%23284734'/%3E%3C/svg%3E");
+  --omniguide-text-base: #2A3247;
+  --omniguide-text-heading: #16201A;
+  --omniguide-text-secondary: #5F6376;
+  --omniguide-text-link: #16201A;
   --omniguide-color-error: #DC2626;
   --omniguide-color-error-light: #FEF2F2;
   --omniguide-color-success: #16A34A;
@@ -63,7 +68,7 @@
   --omniguide-color-warning: #CA8A04;
   --omniguide-color-warning-light: #FEFCE8;
   --omniguide-color-discount: #DC2626;
-  --omniguide-grey-lightest: #F9FAFB;
+  --omniguide-grey-lightest: #F4F3EE;
   --omniguide-grey-lighter: #F3F4F6;
   --omniguide-grey-light: #E5E7EB;
   --omniguide-grey-medium: #9CA3AF;
@@ -76,13 +81,142 @@
   --omniguide-blue-lighter: #DBEAFE;
   --omniguide-blue-border: #BFDBFE;
   --omniguide-blue-text: #1D4ED8;
-  --omniguide-gradient-start: var(--omniguide-color-primary);
-  --omniguide-gradient-middle: color-mix(in srgb, var(--omniguide-color-primary) 30%, white);
-  --omniguide-gradient-end: var(--omniguide-grey-lightest);
-  --omniguide-input-border-color: color-mix(in srgb, var(--omniguide-color-primary) 35%, white);
-  --omniguide-input-background: color-mix(in srgb, var(--omniguide-color-primary) 8%, white);
-  --omniguide-button-border-color: color-mix(in srgb, var(--omniguide-color-primary) 35%, white);
-  --omniguide-button-background-color: color-mix(in srgb, var(--omniguide-color-primary) 15%, white);
-  --omniguide-border-light: color-mix(in srgb, var(--omniguide-text-heading) 10%, transparent);
-  --omniguide-border-lighter: color-mix(in srgb, var(--omniguide-text-heading) 5%, transparent);
+  --omniguide-color-guide-mark: #284734;
+  --omniguide-price-pending-blur: 6px;
+}
+
+:root,
+.omniguide {
+  --_og-brand: var(--omniguide-color-primary);
+  --_og-brand-text: var(--omniguide-color-on-primary, var(--omniguide-color-white));
+  --_og-brand-wash: rgba(22, 32, 26, 0.05);
+  --_og-brand-tint: var(--omniguide-surface-primary-soft, rgba(22, 32, 26, 0.1));
+  --_og-brand-edge: rgba(22, 32, 26, 0.2);
+  --_og-brand-line: rgba(22, 32, 26, 0.4);
+  --_og-brand-glow: var(--omniguide-glow-primary, rgba(22, 32, 26, 0.28));
+  --_og-focus: var(--omniguide-focus-ring-color, rgba(22, 32, 26, 0.4));
+  --_og-action: var(--omniguide-color-action, var(--_og-brand));
+  --_og-action-hover: var(--omniguide-color-action-hover, var(--_og-action));
+  --_og-action-text: var(--omniguide-color-action-text, var(--_og-brand-text));
+  --_og-action-glow: rgba(22, 32, 26, 0.35);
+  --_og-selected: var(--omniguide-color-selected, var(--_og-heading));
+  --_og-selected-text: var(--omniguide-color-selected-text, var(--_og-surface));
+  --_og-selected-tint: rgba(22, 32, 26, 0.12);
+  --_og-accent: var(--omniguide-color-accent);
+  --_og-accent-strong: var(--omniguide-color-accent-strong, var(--_og-accent));
+  --_og-accent-contrast: var(--omniguide-color-accent-contrast);
+  --_og-accent-wash: var(--omniguide-surface-accent-soft, var(--omniguide-color-white));
+  --_og-accent-tint: var(--omniguide-surface-accent-soft-hover, var(--omniguide-grey-lightest));
+  --_og-accent-edge: var(--omniguide-ring-accent, rgba(22, 32, 26, 0.22));
+  --_og-link-underline: var(--omniguide-link-underline, var(--_og-accent));
+  --_og-guide-accent: var(--omniguide-color-guide-accent, var(--_og-accent));
+  --_og-guide-accent-tint: rgba(22, 32, 26, 0.12);
+  --_og-mark: var(--omniguide-color-guide-mark, var(--_og-brand));
+  --_og-mark-tint: rgba(22, 32, 26, 0.1);
+  --_og-mark-line: rgba(22, 32, 26, 0.5);
+  --_og-heading: var(--omniguide-color-text-primary, var(--omniguide-text-heading));
+  --_og-text: var(--omniguide-color-text-primary, var(--omniguide-text-base));
+  --_og-text-secondary: var(--omniguide-color-text-secondary, var(--omniguide-text-secondary));
+  --_og-text-muted-strong: var(--omniguide-text-muted-strong, rgba(22, 32, 26, 0.7));
+  --_og-text-muted: var(--omniguide-text-muted, rgba(22, 32, 26, 0.65));
+  --_og-text-muted-soft: var(--omniguide-text-muted-soft, rgba(22, 32, 26, 0.5));
+  --_og-on-dark: var(--omniguide-color-white);
+  --_og-surface: var(--omniguide-color-surface, var(--omniguide-color-white));
+  --_og-surface-2: var(--omniguide-color-surface-2, var(--omniguide-grey-lightest));
+  --_og-surface-muted: var(--omniguide-color-surface-muted, var(--omniguide-grey-lighter));
+  --_og-surface-frost: rgba(255, 255, 255, 0.9);
+  --_og-surface-veil: rgba(255, 255, 255, 0.7);
+  --_og-surface-haze: rgba(255, 255, 255, 0.3);
+  --_og-surface-disabled: var(--omniguide-disabled-surface, var(--omniguide-grey-light));
+  --_og-skeleton: var(--omniguide-color-skeleton, var(--omniguide-skeleton-fill, rgb(222.04, 221.13, 216.58)));
+  --_og-skeleton-sheen: var(--omniguide-color-skeleton-sheen, var(--_og-surface-frost));
+  --_og-current-wash: transparent;
+  --_og-ink-wash: rgba(22, 32, 26, 0.05);
+  --_og-ink-tint: rgba(22, 32, 26, 0.1);
+  --_og-scrim-soft: rgba(0, 0, 0, 0.3);
+  --_og-scrim: rgba(0, 0, 0, 0.5);
+  --_og-scrim-strong: rgba(0, 0, 0, 0.8);
+  --_og-border-faint: var(--omniguide-border-lighter, rgba(22, 32, 26, 0.05));
+  --_og-border: var(--omniguide-color-border, var(--omniguide-border-light, rgba(22, 32, 26, 0.1)));
+  --_og-border-control: var(--omniguide-border-control, var(--omniguide-grey-light));
+  --_og-border-strong: rgba(22, 32, 26, 0.3);
+  --_og-shadow-faint: rgba(0, 0, 0, 0.05);
+  --_og-shadow-soft: rgba(0, 0, 0, 0.1);
+  --_og-shadow-strong: rgba(0, 0, 0, 0.2);
+  --_og-shadow-heavy: rgba(0, 0, 0, 0.3);
+  --_og-sale: var(--omniguide-color-sale, var(--omniguide-color-discount));
+  --_og-sale-text: var(--omniguide-color-white);
+  --_og-error: var(--omniguide-color-error);
+  --_og-error-tint: var(--omniguide-color-error-light);
+  --_og-error-line: rgba(220, 38, 38, 0.3);
+  --_og-error-ink: rgb(160.6, 36.2, 34.4);
+  --_og-success: var(--omniguide-color-success);
+  --_og-success-tint: var(--omniguide-color-success-light);
+  --_og-success-line: rgba(22, 163, 74, 0.3);
+  --_og-success-ink: rgb(22, 123.7, 59.6);
+  --_og-warning: var(--omniguide-color-warning);
+  --_og-warning-tint: var(--omniguide-color-warning-light);
+  --_og-warning-line: rgba(202, 138, 4, 0.3);
+  --_og-info: var(--omniguide-blue-text);
+  --_og-info-tint: var(--omniguide-blue-light);
+  --_og-info-tint-strong: var(--omniguide-blue-lighter);
+  --_og-info-line: var(--omniguide-blue-border);
+  --_og-rating: var(--omniguide-color-rating, #F59E0B);
+  --_og-chip-bg: var(--omniguide-button-background-color, rgb(220.05, 221.55, 220.65));
+  --_og-chip-border: var(--omniguide-button-border-color, rgb(173.45, 176.95, 174.85));
+  --_og-chip-remove: var(--omniguide-chip-remove-color, rgb(51.2, 58.8, 62.8));
+  --_og-gradient-start: var(--omniguide-gradient-start, var(--_og-brand));
+  --_og-gradient-middle: var(--omniguide-gradient-middle, rgb(185.1, 188.1, 186.3));
+  --_og-gradient-end: var(--omniguide-gradient-end, var(--_og-surface-2));
+  --_og-price-pending: var(--omniguide-price-pending-shadow, var(--_og-shadow-heavy));
+}
+@supports (background: color-mix(in srgb, red, red)) {
+  :root,
+  .omniguide {
+    --_og-brand-wash: color-mix(in srgb, var(--_og-brand) 5%, transparent);
+    --_og-brand-tint: var(--omniguide-surface-primary-soft, color-mix(in srgb, var(--_og-brand) 10%, transparent));
+    --_og-brand-edge: color-mix(in srgb, var(--_og-brand) 20%, transparent);
+    --_og-brand-line: color-mix(in srgb, var(--_og-brand) 40%, transparent);
+    --_og-brand-glow: var(--omniguide-glow-primary, color-mix(in srgb, var(--_og-brand) 28%, transparent));
+    --_og-focus: var(--omniguide-focus-ring-color, color-mix(in srgb, var(--_og-brand) 40%, transparent));
+    --_og-action-hover: var(--omniguide-color-action-hover, color-mix(in srgb, var(--_og-action) 85%, #000));
+    --_og-action-glow: color-mix(in srgb, var(--_og-action) 35%, transparent);
+    --_og-selected-tint: color-mix(in srgb, var(--_og-selected) 12%, transparent);
+    --_og-accent-wash: var(--omniguide-surface-accent-soft, color-mix(in srgb, var(--_og-accent) 6%, var(--_og-surface)));
+    --_og-accent-tint: var(--omniguide-surface-accent-soft-hover, color-mix(in srgb, var(--_og-accent) 12%, var(--_og-surface)));
+    --_og-accent-edge: var(--omniguide-ring-accent, color-mix(in srgb, var(--_og-accent) 22%, transparent));
+    --_og-link-underline: var(--omniguide-link-underline, color-mix(in srgb, var(--_og-accent) 40%, transparent));
+    --_og-guide-accent-tint: color-mix(in srgb, var(--_og-guide-accent) 12%, transparent);
+    --_og-mark-tint: color-mix(in srgb, var(--_og-mark) 10%, var(--_og-surface));
+    --_og-mark-line: color-mix(in srgb, var(--_og-mark) 50%, var(--_og-surface));
+    --_og-text-muted-strong: var(--omniguide-text-muted-strong, color-mix(in srgb, var(--_og-heading) 70%, transparent));
+    --_og-text-muted: var(--omniguide-text-muted, color-mix(in srgb, var(--_og-heading) 65%, transparent));
+    --_og-text-muted-soft: var(--omniguide-text-muted-soft, color-mix(in srgb, var(--_og-heading) 50%, transparent));
+    --_og-surface-frost: color-mix(in srgb, var(--_og-surface) 90%, transparent);
+    --_og-surface-veil: color-mix(in srgb, var(--_og-surface) 70%, transparent);
+    --_og-surface-haze: color-mix(in srgb, var(--_og-surface) 30%, transparent);
+    --_og-surface-disabled: var(--omniguide-disabled-surface, color-mix(in srgb, var(--_og-heading) 12%, transparent));
+    --_og-skeleton: var(--omniguide-color-skeleton, var(--omniguide-skeleton-fill, color-mix(in srgb, var(--_og-surface-2) 91%, #000)));
+    --_og-current-wash: color-mix(in srgb, currentcolor 12%, transparent);
+    --_og-ink-wash: color-mix(in srgb, var(--_og-heading) 5%, transparent);
+    --_og-ink-tint: color-mix(in srgb, var(--_og-heading) 10%, transparent);
+    --_og-border-faint: var(--omniguide-border-lighter, color-mix(in srgb, var(--_og-heading) 5%, transparent));
+    --_og-border: var(--omniguide-color-border, var(--omniguide-border-light, color-mix(in srgb, var(--_og-heading) 10%, transparent)));
+    --_og-border-control: var(--omniguide-border-control, color-mix(in srgb, var(--_og-heading) 16%, transparent));
+    --_og-border-strong: color-mix(in srgb, var(--_og-heading) 30%, transparent);
+    --_og-error-line: color-mix(in srgb, var(--_og-error) 30%, transparent);
+    --_og-error-ink: color-mix(in srgb, var(--_og-error) 70%, var(--_og-heading));
+    --_og-success-line: color-mix(in srgb, var(--_og-success) 30%, transparent);
+    --_og-success-ink: color-mix(in srgb, var(--_og-success) 70%, var(--_og-heading));
+    --_og-warning-line: color-mix(in srgb, var(--_og-warning) 30%, transparent);
+    --_og-chip-bg: var(--omniguide-button-background-color, color-mix(in srgb, var(--_og-brand) 15%, var(--_og-surface)));
+    --_og-chip-border: var(--omniguide-button-border-color, color-mix(in srgb, var(--_og-brand) 35%, var(--_og-surface)));
+    --_og-chip-remove: var(--omniguide-chip-remove-color, color-mix(in srgb, var(--_og-brand) 60%, var(--_og-text-secondary)));
+    --_og-gradient-middle: var(--omniguide-gradient-middle, color-mix(in srgb, var(--_og-brand) 30%, var(--_og-surface)));
+  }
+}
+
+:where(:root) {
+  --omniguide-color-flag-bg: rgba(255, 255, 255, 0.92);
+  --_og-flag-text: #1f2937;
 }
