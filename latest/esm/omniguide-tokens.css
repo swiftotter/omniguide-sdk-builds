@@ -1,4 +1,4 @@
-/*! @swiftotter/omniguide-styles v0.19.1 */
+/*! @swiftotter/omniguide-styles v0.20.0 */
 :where(:root) {
   --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
@@ -118,7 +118,7 @@
   --_og-text: var(--omniguide-color-text-primary, var(--omniguide-text-base));
   --_og-text-secondary: var(--omniguide-color-text-secondary, var(--omniguide-text-secondary));
   --_og-text-muted-strong: var(--omniguide-text-muted-strong, rgba(22, 32, 26, 0.7));
-  --_og-text-muted: var(--omniguide-text-muted, rgba(22, 32, 26, 0.6));
+  --_og-text-muted: var(--omniguide-text-muted, rgba(22, 32, 26, 0.65));
   --_og-text-muted-soft: var(--omniguide-text-muted-soft, rgba(22, 32, 26, 0.5));
   --_og-on-dark: var(--omniguide-color-white);
   --_og-surface: var(--omniguide-color-surface, var(--omniguide-color-white));
@@ -190,7 +190,7 @@
     --_og-mark-tint: color-mix(in srgb, var(--_og-mark) 10%, var(--_og-surface));
     --_og-mark-line: color-mix(in srgb, var(--_og-mark) 50%, var(--_og-surface));
     --_og-text-muted-strong: var(--omniguide-text-muted-strong, color-mix(in srgb, var(--_og-heading) 70%, transparent));
-    --_og-text-muted: var(--omniguide-text-muted, color-mix(in srgb, var(--_og-heading) 60%, transparent));
+    --_og-text-muted: var(--omniguide-text-muted, color-mix(in srgb, var(--_og-heading) 65%, transparent));
     --_og-text-muted-soft: var(--omniguide-text-muted-soft, color-mix(in srgb, var(--_og-heading) 50%, transparent));
     --_og-surface-frost: color-mix(in srgb, var(--_og-surface) 90%, transparent);
     --_og-surface-veil: color-mix(in srgb, var(--_og-surface) 70%, transparent);
