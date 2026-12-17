@@ -1,0 +1,1 @@
+import{a as t,t as a}from"./shared-Bypueng2.js";function r(r){return r.analyticsAdapter?r.analyticsAdapter:!0===r.analytics?.posthog?{track(r,e){try{const t=a();return"function"==typeof t?.capture&&(t.capture(r,e??{}),!0)}catch(c){return t(r,c),!1}},isReady:()=>"function"==typeof a()?.capture}:void 0}export{r as t};
