@@ -1,0 +1,640 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omniguide SDK config served by the backend",
+  "x-omniguide-schema": 1,
+  "type": "object",
+  "properties": {
+    "dataLayerBridge": {
+      "type": "object",
+      "properties": {
+        "elevar": {
+          "type": "boolean"
+        },
+        "gtm": {
+          "type": "boolean"
+        },
+        "pageView": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "experiment": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": [
+            "posthog"
+          ]
+        },
+        "flagKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "enabledWhen": {
+          "type": "string"
+        },
+        "timeoutMs": {
+          "type": "number"
+        },
+        "lateTimeoutMs": {
+          "type": "number"
+        },
+        "overrideKey": {
+          "type": "string"
+        },
+        "registerProperty": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "contextTokenUrl": {
+      "type": "string"
+    },
+    "aiSearchStoreUrl": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "bigcommerce",
+        "generic",
+        "shopify",
+        "magento2"
+      ]
+    },
+    "productSkuSelector": {
+      "type": "string"
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "search": {
+          "type": "boolean"
+        },
+        "productFit": {
+          "type": "boolean"
+        },
+        "categoryGuide": {
+          "type": "boolean"
+        },
+        "discoveryQuestions": {
+          "type": "boolean"
+        },
+        "productTags": {
+          "type": "boolean"
+        },
+        "plpMatchRibbons": {
+          "type": "boolean"
+        },
+        "guideResultsDrawer": {
+          "type": "boolean"
+        },
+        "questionnaireTeaser": {
+          "type": "object",
+          "properties": {
+            "categoryGuide": {
+              "type": "boolean"
+            },
+            "productFit": {
+              "type": "boolean"
+            },
+            "resetOnCollapse": {
+              "type": "boolean"
+            },
+            "layout": {
+              "type": "string",
+              "enum": [
+                "card",
+                "banner"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "selectors": {
+      "type": "object",
+      "properties": {
+        "rootContainer": {
+          "type": "string"
+        },
+        "searchExpandButton": {
+          "type": "string"
+        },
+        "searchToggles": {
+          "type": "string"
+        },
+        "searchInputs": {
+          "type": "string"
+        },
+        "searchForms": {
+          "type": "string"
+        },
+        "quickSearchResults": {
+          "type": "string"
+        },
+        "mobileMenu": {
+          "type": "string"
+        },
+        "mobileNav": {
+          "type": "string"
+        },
+        "wordpress": {
+          "type": "object",
+          "properties": {
+            "searchButton": {
+              "type": "string"
+            },
+            "searchForms": {
+              "type": "string"
+            },
+            "searchInputs": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "fallbackImages": {
+      "type": "object",
+      "properties": {
+        "product": {
+          "type": "string"
+        },
+        "blog": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ui": {
+      "type": "object",
+      "properties": {
+        "searchTitle": {
+          "type": "string"
+        },
+        "searchSubtitle": {
+          "type": "string"
+        },
+        "assistantLabel": {
+          "type": "string"
+        },
+        "searchIconUrl": {
+          "type": "string"
+        },
+        "supportLabel": {
+          "type": "string"
+        },
+        "supportHref": {
+          "type": "string"
+        },
+        "formButtons": {
+          "type": "object"
+        },
+        "searchExampleQuestions": {
+          "type": [
+            "array",
+            "object"
+          ]
+        },
+        "locale": {
+          "type": "string"
+        },
+        "messages": {
+          "type": "object"
+        },
+        "linkColor": {
+          "type": "string"
+        },
+        "merchantLogoUrl": {
+          "type": "string"
+        },
+        "labels": {
+          "type": "object",
+          "properties": {
+            "youSaid": {
+              "type": "string"
+            },
+            "basedOn": {
+              "type": "string"
+            },
+            "startGuide": {
+              "type": "string"
+            },
+            "askQuestion": {
+              "type": "string"
+            },
+            "startGuideShort": {
+              "type": "string"
+            },
+            "guideHeadline": {
+              "type": "string"
+            },
+            "guideHeadlineShort": {
+              "type": "string"
+            },
+            "guideSubtitle": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "zeroPriceDisplay": {
+          "type": "string"
+        },
+        "mobile": {
+          "type": "object",
+          "properties": {
+            "breakpoint": {
+              "type": "number"
+            },
+            "fullScreen": {
+              "type": "boolean"
+            },
+            "searchWidth": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "redundantContentUrls": {
+          "type": "array"
+        },
+        "search": {
+          "type": "object",
+          "properties": {
+            "relatedContentFirstForQuestions": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "inlineSearchTarget": {
+          "type": "string"
+        },
+        "wholePrices": {
+          "type": "boolean"
+        },
+        "searchTrending": {
+          "type": "boolean"
+        },
+        "searchTrendingLabel": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "searchPopularTerms": {
+          "type": [
+            "array",
+            "object"
+          ]
+        },
+        "searchSheetLogo": {
+          "type": "object",
+          "properties": {
+            "selector": {
+              "type": "string"
+            },
+            "src": {
+              "type": "string"
+            },
+            "alt": {
+              "type": "string"
+            },
+            "href": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "urlSuffix": {
+          "type": "string"
+        },
+        "hideTypeaheadContent": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "analytics": {
+      "type": "object",
+      "properties": {
+        "posthog": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ecommerceAnalytics": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "eventMap": {
+          "type": "object"
+        },
+        "dedupeTtlMs": {
+          "type": "number"
+        },
+        "pollIntervalMs": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "consent": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "reader": {
+          "type": "string",
+          "enum": [
+            "osano",
+            "bigcommerce",
+            "magento",
+            "auto"
+          ]
+        },
+        "cookieName": {
+          "type": "string"
+        },
+        "magentoCookieName": {
+          "type": "string"
+        },
+        "magentoWebsiteId": {
+          "type": [
+            "string",
+            "number"
+          ]
+        },
+        "privacyPolicyUrl": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "storageKeys": {
+      "type": "object",
+      "properties": {
+        "sessionId": {
+          "type": "string"
+        },
+        "answeredIntents": {
+          "type": "string"
+        },
+        "conversationId": {
+          "type": "string"
+        },
+        "productAnsweredIntents": {
+          "type": "string"
+        },
+        "productResultsCollapsed": {
+          "type": "string"
+        },
+        "recognizedLocale": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "connectionTimeout": {
+      "type": "number"
+    },
+    "productHydrationEndpoint": {
+      "type": "string"
+    },
+    "categoryHydrationEndpoint": {
+      "type": "string"
+    },
+    "search": {
+      "type": "object",
+      "properties": {
+        "trigger": {
+          "type": "string"
+        },
+        "triggerIcon": {
+          "type": "string"
+        },
+        "triggerIconTarget": {
+          "type": "string"
+        },
+        "replace": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "selector": {
+              "type": "string"
+            },
+            "strategy": {
+              "type": "string",
+              "enum": [
+                "replace",
+                "append",
+                "before",
+                "after"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "icon": {
+          "type": "string"
+        },
+        "loadMode": {
+          "type": "string",
+          "enum": [
+            "click",
+            "idle",
+            "intent"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "pdpWidget": {
+      "type": "object",
+      "properties": {
+        "selector": {
+          "type": "string"
+        },
+        "mount": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "string",
+                  "enum": [
+                    "before",
+                    "after",
+                    "inside",
+                    "replace"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "target": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "string",
+                    "enum": [
+                      "before",
+                      "after",
+                      "inside",
+                      "replace"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          ]
+        },
+        "rootMargin": {
+          "type": "string"
+        },
+        "loadMode": {
+          "type": "string",
+          "enum": [
+            "visible",
+            "immediate"
+          ]
+        },
+        "openMount": {
+          "type": "object",
+          "properties": {
+            "target": {
+              "type": "string"
+            },
+            "position": {
+              "type": "string",
+              "enum": [
+                "before",
+                "after",
+                "inside",
+                "replace"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "plpWidget": {
+      "type": "object",
+      "properties": {
+        "selector": {
+          "type": "string"
+        },
+        "mount": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "target": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "string",
+                  "enum": [
+                    "before",
+                    "after",
+                    "inside",
+                    "replace"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "target": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "string",
+                    "enum": [
+                      "before",
+                      "after",
+                      "inside",
+                      "replace"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          ]
+        },
+        "rootMargin": {
+          "type": "string"
+        },
+        "loadMode": {
+          "type": "string",
+          "enum": [
+            "visible",
+            "immediate"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "plpMatchRibbons": {
+      "type": "object",
+      "properties": {
+        "gridSelector": {
+          "type": "string"
+        },
+        "cardSelector": {
+          "type": "string"
+        },
+        "skuSelector": {
+          "type": "string"
+        },
+        "skuPrefix": {
+          "type": "string"
+        },
+        "skuAttr": {
+          "type": "string"
+        },
+        "reorder": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tokens": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}
