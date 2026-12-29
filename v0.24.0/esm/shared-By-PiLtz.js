@@ -1,0 +1,1 @@
+function e(){const e=document.documentElement,{body:t}=document,l=[e.style.overflow,t.style.overflow],o=!e.style.scrollbarGutter&&window.innerWidth>e.clientWidth;return o&&(e.style.scrollbarGutter="stable"),e.style.overflow="hidden",t.style.overflow="hidden",()=>{[e.style.overflow,t.style.overflow]=l,o&&(e.style.scrollbarGutter="")}}export{e as t};
