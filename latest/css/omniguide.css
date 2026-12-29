@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! @swiftotter/omniguide-styles v0.23.0 */
+/*! @swiftotter/omniguide-styles v0.24.0 */
 :where(:root) {
   --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
@@ -7487,9 +7487,6 @@
   margin: 4px 0 22px;
   font-size: 15px;
   line-height: 1.5;
-  border: 1px solid var(--_og-sheet-rule, var(--_og-border));
-  border-radius: var(--omniguide-radius-lg, 14px);
-  background: var(--_og-sheet-surface, var(--_og-surface));
   animation: omniguide-layout-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 .omniguide .omniguide-qa__answer .omniguide-layout.omniguide-layout p {
@@ -7513,37 +7510,44 @@
 .omniguide .omniguide-layout__product {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-.omniguide .omniguide-layout__product a,
-.omniguide .omniguide-layout__product > span:first-child {
-  display: flex;
-  flex-direction: column;
   gap: 8px;
-  color: inherit;
-  text-decoration: none;
 }
-.omniguide .omniguide-qa__answer .omniguide-layout .omniguide-layout__product a.omniguide-layout__link {
+.omniguide .omniguide-qa__answer .omniguide-layout :is(.omniguide-layout__product, .omniguide-layout__lead) a:is(.omniguide-layout__link, .omniguide-layout__photo) {
   font-weight: inherit;
   color: inherit;
   text-decoration: none;
   border-bottom: 0;
 }
-.omniguide .omniguide-layout__product a:focus-visible .omniguide-layout__name {
+.omniguide .omniguide-layout__link:focus-visible .omniguide-layout__name {
   text-decoration: underline;
 }
 @media (hover: hover) and (pointer: fine) {
-  .omniguide .omniguide-layout__product a:hover .omniguide-layout__name {
+  .omniguide .omniguide-layout__link:hover .omniguide-layout__name {
     text-decoration: underline;
   }
 }
-.omniguide .omniguide-layout__product img {
+@media (hover: hover) and (pointer: fine) {
+  .omniguide :is(.omniguide-layout__product, .omniguide-layout__lead):has(.omniguide-layout__photo:hover) .omniguide-layout__name {
+    text-decoration: underline;
+  }
+}
+.omniguide .omniguide-layout__photo {
+  display: block;
+  flex: none;
+  align-self: flex-start;
+  line-height: 0;
+}
+.omniguide .omniguide-layout__image {
+  flex: none;
   width: var(--_og-layout-image);
   height: var(--_og-layout-image);
   object-fit: contain;
-  border: 1px solid var(--_og-border-faint);
-  border-radius: var(--omniguide-radius-sm, 8px);
-  background: var(--_og-surface);
+}
+.omniguide .omniguide-layout__about {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 .omniguide .omniguide-layout__name {
   font-weight: 600;
@@ -7559,16 +7563,13 @@
   color: var(--_og-rating);
 }
 .omniguide .omniguide-layout__badge {
-  display: inline-block;
+  display: block;
   margin-bottom: 8px;
-  padding: 2px 10px;
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.06em;
   text-transform: var(--omniguide-label-case, uppercase);
-  color: var(--_og-brand-text);
-  border-radius: var(--omniguide-radius-full, 999px);
-  background: var(--_og-brand);
+  color: var(--_og-heading);
 }
 .omniguide .omniguide-layout--compare {
   overflow: hidden;
@@ -7619,12 +7620,6 @@
 .omniguide .omniguide-layout--compare .omniguide-layout__picked {
   background: var(--_og-brand-wash);
 }
-.omniguide .omniguide-layout--compare thead .omniguide-layout__picked {
-  box-shadow: inset 0 3px 0 var(--_og-brand);
-}
-.omniguide .omniguide-layout--procon {
-  padding: 16px 18px;
-}
 .omniguide .omniguide-layout--procon figcaption {
   display: flex;
   align-items: flex-end;
@@ -7632,10 +7627,13 @@
   gap: 12px;
   margin-bottom: 14px;
 }
-.omniguide .omniguide-layout--procon .omniguide-layout__product a,
-.omniguide .omniguide-layout--procon .omniguide-layout__product > span:first-child {
+.omniguide .omniguide-layout--procon .omniguide-layout__product {
   flex-direction: row;
   align-items: center;
+  gap: 14px;
+}
+.omniguide .omniguide-layout--procon .omniguide-layout__photo {
+  align-self: center;
 }
 .omniguide .omniguide-layout__sides {
   display: grid;
@@ -7646,7 +7644,6 @@
   padding: 12px 14px;
   border-radius: var(--omniguide-radius-md, 10px);
   background: var(--_og-layout-tint);
-  box-shadow: inset 3px 0 0 var(--_og-layout-side);
 }
 .omniguide .omniguide-layout__side h4 {
   margin: 0 0 6px;
@@ -7689,24 +7686,35 @@
   content: "⚠";
 }
 .omniguide .omniguide-layout--pick {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 4px 16px;
-  padding: 16px 18px;
-  border-color: var(--_og-brand-edge);
-  background: var(--_og-brand-wash);
-  box-shadow: inset 4px 0 0 var(--_og-brand);
+  --_og-layout-image: var(--omniguide-layout-image-size, 104px);
+  container-type: inline-size;
+  margin-top: 18px;
+  font-size: inherit;
+  line-height: inherit;
 }
 .omniguide .omniguide-layout--pick .omniguide-layout__badge {
-  grid-column: 1/-1;
-  justify-self: start;
+  margin-bottom: 10px;
 }
-.omniguide .omniguide-layout--pick .omniguide-layout__product {
-  --_og-layout-image: var(--omniguide-layout-image-size, 104px);
+.omniguide .omniguide-layout--pick .omniguide-layout__name {
+  font-size: 1.05em;
+  line-height: 1.35;
 }
 .omniguide .omniguide-layout--pick .omniguide-layout__reason {
-  align-self: center;
-  font-size: 16px;
+  margin-top: 6px;
+}
+.omniguide .omniguide-layout__lead {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+@container (max-width: 420px) {
+  .omniguide .omniguide-layout__lead {
+    --_og-layout-image: var(--omniguide-layout-image-size, 72px);
+    gap: 14px;
+  }
+}
+.omniguide .omniguide-layout__lead > .omniguide-layout__about {
+  flex: 1;
 }
 .omniguide .omniguide-feedback {
   display: flex;
