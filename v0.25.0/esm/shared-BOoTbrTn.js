@@ -1,0 +1,2 @@
+function e(e,t,n){document.querySelector(t);const o=e=>{const o=e.target,c=o instanceof Element?o.closest(t):null;c&&n(e,c)};return document.addEventListener(e,o,!0),()=>document.removeEventListener(e,o,!0)}export{e as t};
+//# sourceMappingURL=shared-BOoTbrTn.js.map

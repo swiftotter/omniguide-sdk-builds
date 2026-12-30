@@ -1,0 +1,2 @@
+import{a as t,t as a}from"./shared-Bypueng2.js";function r(r){return r.analyticsAdapter?r.analyticsAdapter:!0===r.analytics?.posthog?{track(r,c){try{const t=a();return"function"==typeof t?.capture&&(t.capture(r,c??{}),!0)}catch(e){return t(r,e),!1}},isReady:()=>"function"==typeof a()?.capture}:void 0}export{r as t};
+//# sourceMappingURL=shared-CuKKlhF4.js.map
