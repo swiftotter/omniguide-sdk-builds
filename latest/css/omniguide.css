@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! @swiftotter/omniguide-styles v0.24.1 */
+/*! @swiftotter/omniguide-styles v0.25.0 */
 :where(:root) {
   --omniguide-label-case: uppercase;
   --omniguide-radius-sm: 4px;
@@ -290,6 +290,10 @@
   letter-spacing: inherit;
   text-align: inherit;
   text-transform: none;
+}
+.omniguide :where(:is(aside, article, fieldset, footer, header, main, nav, section)[class*=omniguide-]) {
+  all: revert;
+  box-sizing: inherit;
 }
 .omniguide :where(img:not(.omniguide-sheet__logo-clone *)) {
   max-width: 100%;
@@ -1015,6 +1019,36 @@
   background-color: var(--_og-scrim-soft);
   backdrop-filter: blur(8px);
   z-index: var(--omniguide-z-modal-backdrop);
+}
+.omniguide .omniguide-modal__layer {
+  display: contents;
+}
+.omniguide .omniguide-modal__layer:popover-open {
+  display: block;
+  position: fixed;
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: transparent;
+  color: inherit;
+  transform: none;
+  translate: none;
+  scale: none;
+  rotate: none;
+  filter: none;
+  opacity: 1;
+  box-shadow: none;
+  transition: none;
+}
+.omniguide .omniguide-modal__layer:popover-open::backdrop {
+  background: none;
+  backdrop-filter: none;
 }
 .omniguide .omniguide-modal__overlay {
   position: fixed;
@@ -2836,6 +2870,65 @@
   font-size: 16px;
   line-height: 1.5;
   color: var(--_og-sheet-muted);
+}
+.omniguide .omniguide-referral {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--_og-sheet-rule);
+  border-radius: 12px;
+  background: var(--_og-sheet-surface);
+}
+.omniguide .omniguide-referral__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/7;
+  object-fit: cover;
+}
+.omniguide .omniguide-referral__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px 20px;
+}
+.omniguide .omniguide-referral__message {
+  margin: 0;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.35;
+  color: var(--_og-sheet-ink);
+}
+.omniguide .omniguide-referral__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.omniguide .omniguide-referral__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: var(--_og-sheet-accent);
+  color: var(--_og-sheet-accent-ink);
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+}
+@container og-sheet-main (min-width: 648px) {
+  .omniguide .omniguide-referral {
+    flex-direction: row;
+  }
+  .omniguide .omniguide-referral__image {
+    width: 45%;
+    aspect-ratio: auto;
+    min-height: 180px;
+  }
+  .omniguide .omniguide-referral__body {
+    flex: 1;
+    justify-content: center;
+    padding: 24px 28px;
+  }
 }
 .omniguide .omniguide-sheet__grid {
   display: grid;

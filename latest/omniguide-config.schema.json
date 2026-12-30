@@ -213,7 +213,9 @@
           "type": "object"
         },
         "linkColor": {
-          "type": "string"
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "maxLength": 7
         },
         "merchantLogoUrl": {
           "type": "string"
