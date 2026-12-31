@@ -17,12 +17,12 @@ picks whose build it is. A tenant pod pins both, as `@<sha>/<folder>/...`.
 
 ### Branch — tenant channel
 
-Tenant builds do **not** live on `main`. Each tenant has its own long-lived
-branch here, built from the matching branch in `swiftotter/omniguide-sdk`:
+Nosler uses the releases on `main`. A tenant that still has its own build has a
+long-lived branch here, built from the matching branch in `swiftotter/omniguide-sdk`:
 
 | Tenant | Branch here | Built from `omniguide-sdk` | Folder used |
 |--------|-------------|----------------------------|-------------|
-| Nosler (NSL) | `nosler` | `nosler` | `dev/` |
+| Nosler (NSL) | `main` | `main` (releases) | `v{version}/` |
 | Rogers | `rogers` | `rogers` | `dev/` |
 | — | `main` | `main` (releases; `develop` before 0.11.0) | `latest/`, `v{version}/` |
 
@@ -34,11 +34,12 @@ tenant channel and are merged into it; they are not pinned directly.
 > `main` reaches that storefront once jsDelivr's branch cache expires. A
 > release adds `v{version}/` and leaves `dev/` alone until that link is pinned.
 
-> **Nosler is `nosler`.** An older branch, `nsl-category-guide-session-fix`,
-> is stale (last built July 2026) and is **not** the NSL channel. Some tooling
-> and docs still name it — they are wrong. Confirm what a page actually loads
-> before deploying: read the `builds@<sha>` in its script tag and
-> `git branch -r --contains <sha>`.
+> **Nosler has no tenant branch.** nosler.com and mcstaging.nosler.com load a
+> `v{version}/` release folder, pinned by commit with SRI hashes. The old
+> `nosler` branch and its `SOI-*-nsl` branches were retired on 2026-12-30
+> (SOI-3007). The tag `nosler-0.9.0-rollback` keeps the commit that the 0.9.0
+> rollback links use: do not delete it. Confirm what a page actually loads
+> before deploying: read the `builds@<sha>` in its script tag.
 
 ### Deploying a tenant channel
 
